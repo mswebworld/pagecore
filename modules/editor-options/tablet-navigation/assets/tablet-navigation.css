@@ -1,0 +1,24 @@
+/**
+ * Tablet Navigation.
+ *
+ * WordPress shows the menu button and hides the inline menu below 600px, then
+ * swaps them back at 600px and up. While this module is on, that swap back
+ * waits until 961px for every Navigation block, except one whose Tablet Menu
+ * switch has been turned off, which carries the class below. Everything else,
+ * the overlay, its colours, the close button and the keyboard handling, is the
+ * block's own.
+ *
+ * Only the "Mobile" overlay setting is affected: "Always" marks its button
+ * .always-shown and its menu .hidden-by-default, and "Off" prints neither.
+ */
+
+@media (max-width: 960px) {
+
+	.wp-block-navigation:not(.is-pc-no-tablet-navigation) .wp-block-navigation__responsive-container-open:not(.always-shown) {
+		display: flex;
+	}
+
+	.wp-block-navigation:not(.is-pc-no-tablet-navigation) .wp-block-navigation__responsive-container:not(.hidden-by-default):not(.is-menu-open) {
+		display: none;
+	}
+}

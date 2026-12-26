@@ -1,0 +1,2844 @@
+# Copyright (C) 2026 Mahesh Patel
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: PageCore 1.0.3\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/pagecore\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-04T10:03:12+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: pagecore\n"
+
+#. Plugin Name of the plugin
+#: pagecore.php
+msgid "PageCore – Designer-Made Starter Sites for the Block Editor"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: pagecore.php
+msgid "https://pagecore.net/"
+msgstr ""
+
+#. Description of the plugin
+#: pagecore.php
+msgid "Your next website is already built. Import it in a few clicks, swap sections and restyle it anytime. Core Gutenberg blocks, no page builder."
+msgstr ""
+
+#. Author of the plugin
+#: pagecore.php
+msgid "Mahesh Patel"
+msgstr ""
+
+#: includes/core/class-admin-menu.php:100
+#: includes/core/class-admin-menu.php:101
+#: includes/core/class-modules-screen.php:33
+msgid "PageCore"
+msgstr ""
+
+#: includes/core/class-admin-menu.php:111
+#: includes/core/class-admin-menu.php:112
+#: build/modules-screen/index.js:4
+#: src/modules-screen/ModulesScreen.js:202
+msgid "Settings"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: includes/core/class-demo-wire.php:467
+#, php-format
+msgid "This demo also uses %s. PageCore won't install it, so install it yourself if you need it."
+msgstr ""
+
+#: includes/core/class-filesystem.php:45
+msgid "WordPress could not get direct access to the filesystem on this host."
+msgstr ""
+
+#: includes/core/class-http.php:98
+msgid "it is not a complete web address"
+msgstr ""
+
+#: includes/core/class-http.php:105
+msgid "only https addresses are fetched"
+msgstr ""
+
+#: includes/core/class-http.php:112
+msgid "it carries a username or password"
+msgstr ""
+
+#: includes/core/class-http.php:118
+msgid "that host is not one this site is configured to fetch from. Demo sources are listed in the plugin's demos.json"
+msgstr ""
+
+#: includes/core/class-http.php:127
+msgid "its host name could not be looked up. Try again in a moment"
+msgstr ""
+
+#: includes/core/class-http.php:134
+msgid "it resolves to a private or reserved address"
+msgstr ""
+
+#. translators: 1: the address that was refused, 2: the reason.
+#: includes/core/class-http.php:332
+#, php-format
+msgid "PageCore will not request %1$s, because %2$s."
+msgstr ""
+
+#. translators: 1: URL, 2: formatted size.
+#: includes/core/class-http.php:360
+#, php-format
+msgid "%1$s returned more than %2$s, which is more than a demo document should ever be."
+msgstr ""
+
+#. translators: %s: the URL that returned unreadable content.
+#: includes/core/class-http.php:375
+#, php-format
+msgid "%s did not return readable JSON."
+msgstr ""
+
+#. translators: %s: the address that redirected.
+#: includes/core/class-http.php:502
+#, php-format
+msgid "%s redirected without saying where to."
+msgstr ""
+
+#. translators: 1: the address that redirected, 2: why its destination was refused.
+#: includes/core/class-http.php:517
+#, php-format
+msgid "%1$s redirected to an address PageCore will not follow. %2$s"
+msgstr ""
+
+#. translators: 1: the address that redirected, 2: the number of redirects allowed.
+#: includes/core/class-http.php:532
+#, php-format
+msgid "%1$s redirected more than %2$d times, so PageCore stopped following it."
+msgstr ""
+
+#. translators: %s: the URL that produced an empty file.
+#: includes/core/class-http.php:574
+#, php-format
+msgid "Downloading %s produced an empty file."
+msgstr ""
+
+#. translators: 1: URL, 2: formatted size limit.
+#: includes/core/class-http.php:593
+#, php-format
+msgid "%1$s is larger than the %2$s PageCore will download, so it was left out."
+msgstr ""
+
+#. translators: 1: URL, 2: HTTP status code, 3: HTTP status message.
+#: includes/core/class-http.php:647
+#, php-format
+msgid "%1$s responded with %2$d %3$s."
+msgstr ""
+
+#: includes/core/class-http.php:650
+msgid "Error"
+msgstr ""
+
+#: includes/core/class-modules-screen.php:27
+msgid "Your account does not have permission to manage PageCore."
+msgstr ""
+
+#: includes/core/class-modules-screen.php:34
+#: build/modules-screen/index.js:4
+#: src/modules-screen/ModulesScreen.js:242
+msgid "Loading modules…"
+msgstr ""
+
+#: includes/core/class-modules.php:261
+msgid "That module does not exist."
+msgstr ""
+
+#. translators: 1: required PHP version, 2: PHP version running on this site.
+#: includes/core/class-requirements.php:44
+#, php-format
+msgid "PageCore needs PHP %1$s or newer. This site runs PHP %2$s."
+msgstr ""
+
+#. translators: 1: required WordPress version, 2: WordPress version running on this site.
+#: includes/core/class-requirements.php:53
+#, php-format
+msgid "PageCore needs WordPress %1$s or newer. This site runs WordPress %2$s."
+msgstr ""
+
+#: includes/core/class-requirements.php:82
+msgid "PageCore is installed but not running."
+msgstr ""
+
+#: includes/core/class-rest-controller.php:64
+msgid "You must be signed in to do that."
+msgstr ""
+
+#: includes/core/class-rest-controller.php:72
+msgid "Your account does not have permission to do that."
+msgstr ""
+
+#. translators: %s: theme name.
+#: includes/core/class-theme-setup.php:68
+#, php-format
+msgid "The %s theme is installed but not enabled for this site. A network administrator can enable it under Network Admin, Themes."
+msgstr ""
+
+#: includes/core/class-theme-setup.php:89
+#: includes/core/class-theme-setup.php:131
+#: build/modules-screen/index.js:1
+#: src/modules-screen/ThemeNotice.js:35
+msgid "PageCore FSE"
+msgstr ""
+
+#: includes/core/class-theme-setup.php:117
+msgid "Your account cannot change the theme."
+msgstr ""
+
+#: includes/core/class-theme-setup.php:137
+msgid "The PageCore FSE theme could not be activated."
+msgstr ""
+
+#: includes/core/class-theme-setup.php:174
+msgid "Your account cannot install themes."
+msgstr ""
+
+#. translators: %s: theme slug.
+#: includes/core/class-theme-setup.php:198
+#, php-format
+msgid "The %s theme could not be found on WordPress.org. Install it from Appearance, Themes."
+msgstr ""
+
+#. translators: 1: theme slug, 2: required PHP version, 3: PHP version of this site.
+#: includes/core/class-theme-setup.php:215
+#, php-format
+msgid "The %1$s theme needs PHP %2$s or newer, and this site runs PHP %3$s."
+msgstr ""
+
+#. translators: 1: theme slug, 2: required WordPress version, 3: WordPress version of this site.
+#: includes/core/class-theme-setup.php:229
+#, php-format
+msgid "The %1$s theme needs WordPress %2$s or newer, and this site runs WordPress %3$s."
+msgstr ""
+
+#. translators: %s: theme slug.
+#: includes/core/class-theme-setup.php:250
+#, php-format
+msgid "The %s theme could not be installed."
+msgstr ""
+
+#: includes/core/rest/class-modules-rest.php:123
+msgid "That module has no such option."
+msgstr ""
+
+#: includes/core/rest/class-modules-rest.php:195
+msgid "Stable module identifier."
+msgstr ""
+
+#: includes/core/rest/class-modules-rest.php:200
+msgid "Name shown in the admin."
+msgstr ""
+
+#: includes/core/rest/class-modules-rest.php:205
+msgid "What the module does."
+msgstr ""
+
+#: includes/core/rest/class-modules-rest.php:210
+msgid "Whether the module runs on this site."
+msgstr ""
+
+#: includes/core/rest/class-modules-rest.php:214
+msgid "Whether this environment can run the module."
+msgstr ""
+
+#: includes/core/rest/class-modules-rest.php:219
+msgid "Why the module cannot run here."
+msgstr ""
+
+#: includes/core/rest/class-modules-rest.php:224
+msgid "Whether the module adds a submenu screen."
+msgstr ""
+
+#: includes/core/rest/class-modules-rest.php:230
+msgid "Address of the module screen."
+msgstr ""
+
+#: includes/core/rest/class-modules-rest.php:235
+msgid "Site-wide switches the module offers."
+msgstr ""
+
+#: includes/core/rest/class-svg-rest.php:71
+msgid "The module that holds this setting is not installed."
+msgstr ""
+
+#. translators: %s: site address.
+#: modules/demos/class-demo-client.php:60
+#, php-format
+msgid "%s does not publish a PageCore demo."
+msgstr ""
+
+#. translators: 1: site address, 2: format version.
+#: modules/demos/class-demo-client.php:72
+#, php-format
+msgid "%1$s publishes demo format %2$s, which this version of PageCore cannot read. Update PageCore."
+msgstr ""
+
+#. translators: 1: stage name, 2: page number.
+#: modules/demos/class-demo-client.php:114
+#, php-format
+msgid "The demo returned an unreadable %1$s stage (page %2$d). Nothing from that part was imported. Try again later."
+msgstr ""
+
+#: modules/demos/class-demos-module.php:34
+#: modules/demos/class-demos-module.php:145
+#: build/demos/index.js:64
+#: modules/demos/src/DemosScreen.js:106
+msgid "Starter Sites"
+msgstr ""
+
+#: modules/demos/class-demos-module.php:43
+msgid "Import complete starter websites with content, media and styles."
+msgstr ""
+
+#: modules/demos/class-demos-module.php:139
+msgid "Your account does not have permission to import demos."
+msgstr ""
+
+#: modules/demos/class-demos-module.php:146
+msgid "Loading starter sites…"
+msgstr ""
+
+#: modules/demos/class-dependency-installer.php:51
+msgid "The demo did not say which theme it needs."
+msgstr ""
+
+#. translators: %s: theme name.
+#: modules/demos/class-dependency-installer.php:67
+#: modules/demos/class-preflight.php:313
+#, php-format
+msgid "This demo is built for the %s theme, which PageCore does not install. Install and activate it yourself if you want to use this demo."
+msgstr ""
+
+#: modules/demos/class-dependency-installer.php:80
+msgid "This demo needs a different theme, and your account cannot change the theme."
+msgstr ""
+
+#. translators: %s: theme name.
+#: modules/demos/class-dependency-installer.php:112
+#, php-format
+msgid "The %s theme could not be activated."
+msgstr ""
+
+#. translators: %s: theme name.
+#: modules/demos/class-dependency-installer.php:121
+#, php-format
+msgid "Activated the %s theme."
+msgstr ""
+
+#. translators: %s: theme name.
+#: modules/demos/class-dependency-installer.php:144
+#, php-format
+msgid "Installing the %s theme from WordPress.org."
+msgstr ""
+
+#: modules/demos/class-import-run.php:726
+msgid "Getting ready"
+msgstr ""
+
+#: modules/demos/class-import-run.php:727
+msgid "Importing categories and tags"
+msgstr ""
+
+#: modules/demos/class-import-run.php:728
+msgid "Importing forms"
+msgstr ""
+
+#: modules/demos/class-import-run.php:729
+msgid "Importing images"
+msgstr ""
+
+#: modules/demos/class-import-run.php:730
+msgid "Importing patterns"
+msgstr ""
+
+#: modules/demos/class-import-run.php:731
+msgid "Importing pages and posts"
+msgstr ""
+
+#: modules/demos/class-import-run.php:732
+msgid "Importing menus"
+msgstr ""
+
+#: modules/demos/class-import-run.php:733
+msgid "Importing templates"
+msgstr ""
+
+#: modules/demos/class-import-run.php:734
+msgid "Importing colours, fonts and spacing"
+msgstr ""
+
+#: modules/demos/class-import-run.php:735
+msgid "Reconnecting images and links"
+msgstr ""
+
+#: modules/demos/class-import-run.php:736
+msgid "Applying site settings"
+msgstr ""
+
+#: modules/demos/class-import-run.php:737
+msgid "Finishing up"
+msgstr ""
+
+#. translators: %s: style name.
+#: modules/demos/class-import-site-style.php:87
+#, php-format
+msgid "This demo uses the \"%s\" style, which is not in this site's Style Library, so the theme's own style stays."
+msgstr ""
+
+#. translators: %s: style name.
+#: modules/demos/class-import-site-style.php:140
+#, php-format
+msgid "Applied the \"%s\" style from the Style Library."
+msgstr ""
+
+#: modules/demos/class-importer.php:128
+msgid "The import reached a stage it does not know how to run."
+msgstr ""
+
+#. translators: %s: demo name.
+#: modules/demos/class-importer.php:142
+#, php-format
+msgid "Starting the %s import."
+msgstr ""
+
+#. translators: 1: previous demo name, 2: number of objects, 3: number of terms.
+#: modules/demos/class-importer.php:222
+#, php-format
+msgid "Put the site back to how it was before the %1$s demo: removed the %2$d items and %3$d terms it imported, with what depended on them, such as their comments and the messages sent through its forms, and restored your settings and styles."
+msgstr ""
+
+#. translators: 1: number of objects, 2: number of terms.
+#: modules/demos/class-importer.php:232
+#, php-format
+msgid "Put the site back to how it was before the earlier demo: removed the %1$d items and %2$d terms it imported, with what depended on them, such as their comments and the messages sent through its forms, and restored your settings and styles."
+msgstr ""
+
+#. translators: %d: number of records.
+#: modules/demos/class-importer.php:258
+#, php-format
+msgid "Put back %d record the previous demo had changed rather than created."
+msgid_plural "Put back %d records the previous demo had changed rather than created."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: imported count, 2: failed count.
+#: modules/demos/class-importer.php:314
+#, php-format
+msgid "Finished. %1$d items imported, %2$d could not be imported."
+msgstr ""
+
+#. translators: %d: imported count.
+#: modules/demos/class-importer.php:320
+#, php-format
+msgid "Finished. %d items imported."
+msgstr ""
+
+#: modules/demos/class-importer.php:399
+msgid "Set the editor back to showing page content, so imported pages open the way the demo has them."
+msgstr ""
+
+#: modules/demos/class-importer.php:447
+msgid "Import cancelled. Everything imported so far is still here, and can be removed in one click."
+msgstr ""
+
+#: modules/demos/class-preflight.php:244
+msgid "A plugin PageCore does not install"
+msgstr ""
+
+#: modules/demos/class-preflight.php:269
+msgid "The theme this demo is built for"
+msgstr ""
+
+#. translators: %s: theme name.
+#: modules/demos/class-preflight.php:297
+#, php-format
+msgid "%s is active on this site."
+msgstr ""
+
+#. translators: %s: theme name.
+#: modules/demos/class-preflight.php:330
+#, php-format
+msgid "%s is installed but not enabled for this site. A network administrator can enable it under Network Admin, Themes."
+msgstr ""
+
+#. translators: %s: theme name.
+#: modules/demos/class-preflight.php:344
+#, php-format
+msgid "%s is installed here and will be activated during the import."
+msgstr ""
+
+#. translators: %s: theme name.
+#: modules/demos/class-preflight.php:349
+#, php-format
+msgid "This demo needs the %s theme, and your account cannot change themes."
+msgstr ""
+
+#. translators: %s: theme name.
+#: modules/demos/class-preflight.php:366
+#, php-format
+msgid "%s is not on this site yet, and will be installed from WordPress.org and activated during the import."
+msgstr ""
+
+#. translators: %s: theme name.
+#: modules/demos/class-preflight.php:371
+#, php-format
+msgid "This demo needs the %s theme, which is not on this site and cannot be installed by your account."
+msgstr ""
+
+#: modules/demos/class-preflight.php:389
+msgid "Your account can import"
+msgstr ""
+
+#: modules/demos/class-preflight.php:393
+msgid "You can create content and change site settings."
+msgstr ""
+
+#: modules/demos/class-preflight.php:394
+#: modules/demos/rest/class-demos-rest.php:196
+msgid "Importing creates content and changes site settings, which your account cannot do."
+msgstr ""
+
+#: modules/demos/class-preflight.php:408
+msgid "Your account can upload media"
+msgstr ""
+
+#: modules/demos/class-preflight.php:412
+msgid "The demo’s images can be added to the media library."
+msgstr ""
+
+#: modules/demos/class-preflight.php:413
+msgid "Your account does not have permission to upload the media required by this starter site."
+msgstr ""
+
+#: modules/demos/class-preflight.php:426
+msgid "Design effects"
+msgstr ""
+
+#: modules/demos/class-preflight.php:430
+msgid "The starter site’s design effects will be kept."
+msgstr ""
+
+#: modules/demos/class-preflight.php:431
+msgid "Some design effects need your network admin to import this site. On a network, WordPress removes custom CSS when a site admin imports it."
+msgstr ""
+
+#: modules/demos/class-preflight.php:456
+msgid "The uploads folder is writable"
+msgstr ""
+
+#: modules/demos/class-preflight.php:460
+msgid "Images can be saved."
+msgstr ""
+
+#: modules/demos/class-preflight.php:461
+msgid "Images cannot be saved, so the import would fail partway through."
+msgstr ""
+
+#: modules/demos/class-preflight.php:470
+msgid "There is room on disk"
+msgstr ""
+
+#. translators: %s: formatted disk space.
+#: modules/demos/class-preflight.php:476
+#, php-format
+msgid "%s free."
+msgstr ""
+
+#. translators: 1: free space, 2: estimated need.
+#: modules/demos/class-preflight.php:481
+#, php-format
+msgid "Only %1$s free, and this demo needs roughly %2$s."
+msgstr ""
+
+#: modules/demos/class-preflight.php:502
+msgid "An image library is installed"
+msgstr ""
+
+#: modules/demos/class-preflight.php:506
+msgid "Thumbnails can be generated."
+msgstr ""
+
+#: modules/demos/class-preflight.php:507
+msgid "Neither GD nor Imagick is available, so WordPress cannot resize the demo’s images."
+msgstr ""
+
+#: modules/demos/class-preflight.php:516
+msgid "WebP images are supported"
+msgstr ""
+
+#: modules/demos/class-preflight.php:520
+msgid "WebP images will render correctly."
+msgstr ""
+
+#: modules/demos/class-preflight.php:521
+msgid "This host cannot resize WebP. Those images will import at full size only."
+msgstr ""
+
+#: modules/demos/class-preflight.php:527
+msgid "SVG icons can be checked"
+msgstr ""
+
+#: modules/demos/class-preflight.php:530
+msgid "PHP’s DOM extension is not installed, so SVG icons cannot be checked. Their PNG versions are used instead."
+msgstr ""
+
+#: modules/demos/class-preflight.php:551
+msgid "PHP has enough memory"
+msgstr ""
+
+#: modules/demos/class-preflight.php:555
+msgid "Images can be resized comfortably."
+msgstr ""
+
+#. translators: %s: memory limit.
+#: modules/demos/class-preflight.php:558
+#, php-format
+msgid "The memory limit is %s. The import will use smaller batches and take longer."
+msgstr ""
+
+#: modules/demos/class-preflight.php:564
+msgid "PHP has enough time per request"
+msgstr ""
+
+#: modules/demos/class-preflight.php:568
+msgid "Each batch has time to finish."
+msgstr ""
+
+#. translators: %d: seconds.
+#: modules/demos/class-preflight.php:571
+#, php-format
+msgid "Requests are cut off after %d seconds, so the import runs in smaller pieces."
+msgstr ""
+
+#: modules/demos/class-preflight.php:591
+msgid "The demo site is reachable"
+msgstr ""
+
+#. translators: %s: demo site address.
+#: modules/demos/class-preflight.php:597
+#, php-format
+msgid "Reached %s."
+msgstr ""
+
+#. translators: %s: form title.
+#: modules/demos/class-provenance.php:397
+#, php-format
+msgid "The form \"%s\" was left in place, because WPForms is not active and a form is only deleted through WPForms."
+msgstr ""
+
+#. translators: %s: form title.
+#: modules/demos/class-provenance.php:404
+#, php-format
+msgid "The form \"%s\" was left in place, because WPForms did not delete it."
+msgstr ""
+
+#. translators: %d: number of items.
+#: modules/demos/class-provenance.php:550
+#, php-format
+msgid "%d imported item could not be deleted and was left in place."
+msgid_plural "%d imported items could not be deleted and were left in place."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of records.
+#: modules/demos/class-provenance.php:563
+#, php-format
+msgid "%d record of yours that the demo had changed could not be put back yet."
+msgid_plural "%d of your records that the demo had changed could not be put back yet."
+msgstr[0] ""
+msgstr[1] ""
+
+#: modules/demos/class-provenance.php:577
+msgid "PageCore tries again the next time a demo is imported."
+msgstr ""
+
+#: modules/demos/class-svg-sanitizer.php:480
+msgid "The SVG file is empty."
+msgstr ""
+
+#. translators: %s: formatted file size.
+#: modules/demos/class-svg-sanitizer.php:488
+#: modules/demos/class-svg-sanitizer.php:643
+#, php-format
+msgid "The SVG is larger than %s, which is more than an image needs, so it was refused."
+msgstr ""
+
+#: modules/demos/class-svg-sanitizer.php:500
+msgid "This is a compressed SVG. Save it as a plain .svg file and try again."
+msgstr ""
+
+#: modules/demos/class-svg-sanitizer.php:507
+msgid "This file is named as an SVG but its contents are not one."
+msgstr ""
+
+#: modules/demos/class-svg-sanitizer.php:514
+msgid "The SVG declares a doctype or entity and was refused."
+msgstr ""
+
+#: modules/demos/class-svg-sanitizer.php:520
+msgid "This icon contained script, so it was left out to keep your site safe."
+msgstr ""
+
+#: modules/demos/class-svg-sanitizer.php:529
+msgid "SVG icons cannot be checked on this server because PHP’s DOM extension is not installed, so they were not imported."
+msgstr ""
+
+#: modules/demos/class-svg-sanitizer.php:549
+msgid "The SVG is not valid XML."
+msgstr ""
+
+#: modules/demos/class-svg-sanitizer.php:553
+msgid "The SVG declares a doctype and was refused."
+msgstr ""
+
+#: modules/demos/class-svg-sanitizer.php:559
+#: modules/demos/class-svg-sanitizer.php:563
+msgid "The file has no SVG root element."
+msgstr ""
+
+#: modules/demos/class-svg-sanitizer.php:569
+msgid "Nothing renderable was left after sanitization."
+msgstr ""
+
+#: modules/demos/class-svg-sanitizer.php:575
+#: modules/demos/class-svg-sanitizer.php:658
+msgid "The sanitized SVG could not be written."
+msgstr ""
+
+#: modules/demos/class-svg-sanitizer.php:635
+msgid "The SVG file could not be read."
+msgstr ""
+
+#: modules/demos/class-svg-support.php:269
+msgid "PageCore does not accept compressed SVG files."
+msgstr ""
+
+#: modules/demos/class-wpforms-import.php:127
+msgid "WPForms is not active on this site."
+msgstr ""
+
+#: modules/demos/class-wpforms-import.php:133
+msgid "the demo did not send a form WPForms can read."
+msgstr ""
+
+#: modules/demos/class-wpforms-import.php:140
+msgid "none of its fields can be shown by WPForms Lite."
+msgstr ""
+
+#: modules/demos/class-wpforms-import.php:144
+msgid "Contact form"
+msgstr ""
+
+#: modules/demos/class-wpforms-import.php:159
+msgid "WPForms did not create the form. Your account may not be allowed to manage forms."
+msgstr ""
+
+#. translators: %s: form title.
+#: modules/demos/class-wpforms-import.php:178
+#, php-format
+msgid "WPForms did not save the form, and the empty form \"%s\" it had started could not be removed. You can delete it under WPForms > All Forms."
+msgstr ""
+
+#: modules/demos/class-wpforms-import.php:184
+msgid "WPForms did not save the form. Your account may not be allowed to manage forms."
+msgstr ""
+
+#. translators: 1: form title, 2: comma separated field types.
+#: modules/demos/class-wpforms-import.php:307
+#, php-format
+msgid "%1$s came with fields this site cannot show, and they were left out: %2$s"
+msgstr ""
+
+#: modules/demos/class-wpforms-import.php:343
+#: modules/demos/stages/class-import-media.php:122
+msgid "unknown"
+msgstr ""
+
+#: modules/demos/class-wpforms-import.php:574
+msgid "Thanks for contacting us! We will be in touch with you shortly."
+msgstr ""
+
+#: modules/demos/rest/class-demos-rest.php:226
+#: modules/demos/rest/class-demos-rest.php:246
+#: modules/demos/rest/class-demos-rest.php:273
+msgid "That demo is not in the library."
+msgstr ""
+
+#: modules/demos/rest/class-demos-rest.php:282
+msgid "This site cannot import that demo yet. Check the pre-flight report."
+msgstr ""
+
+#: modules/demos/rest/class-demos-rest.php:293
+msgid "Another import is starting on this site right now. Wait a moment, then reload this page."
+msgstr ""
+
+#: modules/demos/rest/class-demos-rest.php:303
+msgid "An import is already running. Finish or cancel it first."
+msgstr ""
+
+#: modules/demos/rest/class-demos-rest.php:331
+#: modules/demos/rest/class-demos-rest.php:394
+#: modules/demos/rest/class-demos-rest.php:418
+msgid "That import no longer exists."
+msgstr ""
+
+#. translators: %d: number of minutes.
+#: modules/demos/rest/class-demos-rest.php:355
+#, php-format
+msgid "PageCore is waiting for an earlier step of this import to finish, and carries on by itself when it does. If the server stopped that step, this can take up to %d minute."
+msgid_plural "PageCore is waiting for an earlier step of this import to finish, and carries on by itself when it does. If the server stopped that step, this can take up to %d minutes."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of items, 2: number of terms.
+#: modules/demos/rest/class-demos-rest.php:426
+#, php-format
+msgid "Removed %1$d items and %2$d terms, and put your site settings back."
+msgstr ""
+
+#. translators: %d: number of records.
+#: modules/demos/rest/class-demos-rest.php:434
+#, php-format
+msgid "%d record the demo changed rather than created, such as your Styles, was restored rather than deleted."
+msgid_plural "%d records the demo changed rather than created, such as your Styles, were restored rather than deleted."
+msgstr[0] ""
+msgstr[1] ""
+
+#: modules/demos/rest/class-demos-rest.php:470
+msgid "PageCore is still finishing a step of this import. Try again in a moment."
+msgstr ""
+
+#. translators: %s: reason the demo site could not be read.
+#: modules/demos/rest/class-demos-rest.php:489
+#, php-format
+msgid "PageCore could not read that demo site. Check that it is online and that its Demo Source module is switched on and publishing. (%s)"
+msgstr ""
+
+#. translators: 1: file name, 2: media type.
+#: modules/demos/stages/class-import-media.php:120
+#, php-format
+msgid "%1$s was left out. PageCore does not import %2$s files."
+msgstr ""
+
+#: modules/demos/stages/class-import-media.php:121
+msgid "A file"
+msgstr ""
+
+#: modules/demos/stages/class-import-media.php:133
+msgid "The demo sent a file with no usable name, so it was left out."
+msgstr ""
+
+#: modules/demos/stages/class-import-media.php:153
+msgid "Used the PNG version instead, as you chose."
+msgstr ""
+
+#: modules/demos/stages/class-import-media.php:166
+msgid "This icon is only available as an SVG, and SVG was declined, so a placeholder icon is shown in its place. Replace it with an icon of your own."
+msgstr ""
+
+#: modules/demos/stages/class-import-media.php:178
+msgid "The SVG version was imported instead."
+msgstr ""
+
+#: modules/demos/stages/class-import-media.php:193
+msgid "Already in the media library."
+msgstr ""
+
+#. translators: 1: file name, 2: reason.
+#: modules/demos/stages/class-import-media.php:223
+#, php-format
+msgid "Could not import %1$s, so a placeholder is shown in its place. Replace it with an image of your own. Reason: %2$s"
+msgstr ""
+
+#. translators: 1: name of the file, page or other item that failed, 2: reason.
+#: modules/demos/stages/class-import-media.php:236
+#: modules/demos/stages/class-import-objects.php:222
+#: modules/demos/stages/class-import-objects.php:296
+#, php-format
+msgid "Could not import %1$s: %2$s"
+msgstr ""
+
+#: modules/demos/stages/class-import-media.php:258
+msgid "The demo did not give an address for this file."
+msgstr ""
+
+#: modules/demos/stages/class-import-media.php:264
+msgid "A temporary file could not be created."
+msgstr ""
+
+#. translators: 1: item title, 2: plugin name.
+#: modules/demos/stages/class-import-objects.php:107
+#, php-format
+msgid "%1$s was left out, because %2$s is not active on this site. Activate %2$s and import the demo again to bring it in."
+msgstr ""
+
+#: modules/demos/stages/class-import-objects.php:108
+#: modules/demos/stages/class-import-objects.php:123
+msgid "An item"
+msgstr ""
+
+#. translators: 1: item title, 2: post type name, 3: stage name.
+#: modules/demos/stages/class-import-objects.php:122
+#, php-format
+msgid "%1$s was left out. The demo sent it as a %2$s during the %3$s stage, which is not a kind of content that stage carries."
+msgstr ""
+
+#: modules/demos/stages/class-import-objects.php:124
+msgid "unknown type"
+msgstr ""
+
+#. translators: 1: item title, 2: post type name.
+#: modules/demos/stages/class-import-objects.php:138
+#, php-format
+msgid "%1$s was left out, because this site has no %2$s content type. That usually means the plugin it belongs to is not active."
+msgstr ""
+
+#. translators: %s: form title.
+#: modules/demos/stages/class-import-objects.php:280
+#, php-format
+msgid "The form \"%s\" from your earlier import of this demo has messages sent through it, so it was left exactly as it is, messages and all, and is one of your own forms now. The demo's form was added as a new form."
+msgstr ""
+
+#: modules/demos/stages/class-import-objects.php:353
+#: modules/demos/stages/class-import-objects.php:370
+#: modules/demos/stages/class-import-objects.php:408
+#: modules/demos/stages/class-import-objects.php:429
+msgid "Site styles"
+msgstr ""
+
+#. translators: %s: theme slug the styles record belongs to.
+#: modules/demos/stages/class-import-objects.php:356
+#, php-format
+msgid "The demo also sent a styles record left over from the %s theme. It was left out, because it is not the one this demo is built with."
+msgstr ""
+
+#: modules/demos/stages/class-import-objects.php:371
+msgid "The demo's styles record could not be read, so it was left out."
+msgstr ""
+
+#: modules/demos/stages/class-import-objects.php:409
+msgid "The demo sent an empty styles record, which would have erased the styles already imported. It was left out."
+msgstr ""
+
+#. translators: %s: reason.
+#: modules/demos/stages/class-import-objects.php:432
+#, php-format
+msgid "Could not import the site styles: %s"
+msgstr ""
+
+#: modules/demos/stages/class-import-objects.php:464
+msgid "Replaced the site styles: colours, typography and spacing. Your previous styles were saved, and removing this demo puts them back."
+msgstr ""
+
+#: modules/demos/stages/class-import-objects.php:476
+msgid "Imported the site styles: colours, typography and spacing."
+msgstr ""
+
+#. translators: 1: item title, 2: comma separated block names.
+#: modules/demos/stages/class-import-objects.php:695
+#, php-format
+msgid "%1$s came with blocks this site cannot render, and they were left out: %2$s"
+msgstr ""
+
+#: modules/demos/stages/class-import-settings.php:97
+msgid "Saved the current site settings, so they can be restored."
+msgstr ""
+
+#: modules/demos/stages/class-import-settings.php:128
+msgid "The page or image this setting points at was not imported."
+msgstr ""
+
+#: modules/demos/stages/class-import-settings.php:141
+msgid "The demo sent a value this setting cannot hold, so the setting was left alone."
+msgstr ""
+
+#: modules/demos/stages/class-import-settings.php:152
+msgid "Set the front page."
+msgstr ""
+
+#: modules/demos/stages/class-import-terms.php:112
+msgid "The demo sent a term with no name, so it was left out."
+msgstr ""
+
+#. translators: %s: taxonomy name.
+#: modules/demos/stages/class-import-terms.php:131
+#, php-format
+msgid "The %s taxonomy is private on this site, so this term was left out."
+msgstr ""
+
+#. translators: %s: taxonomy name.
+#: modules/demos/stages/class-import-terms.php:145
+#, php-format
+msgid "This site has no %s taxonomy, so this category was left out."
+msgstr ""
+
+#: modules/demos/stages/class-import-terms.php:163
+msgid "A term with this slug already exists."
+msgstr ""
+
+#. translators: 1: term name, 2: reason.
+#: modules/demos/stages/class-import-terms.php:189
+#, php-format
+msgid "Could not import the term %1$s: %2$s"
+msgstr ""
+
+#: modules/design-library/class-design-library-module.php:45
+msgid "Design Library"
+msgstr ""
+
+#: modules/design-library/class-design-library-module.php:54
+msgid "Insert ready-made sections and complete pages from the PageCore Library button in the editor."
+msgstr ""
+
+#: modules/design-library/class-design-library-module.php:84
+msgid "Open the Design Library automatically on new pages"
+msgstr ""
+
+#: modules/design-library/class-design-library-module.php:85
+msgid "Opens the library when anyone starts a new page or post."
+msgstr ""
+
+#: modules/design-library/class-design-library-module.php:136
+msgid "Switch the Starter Sites module on first. The Design Library reads its patterns and kits from the demo sites that module lists."
+msgstr ""
+
+#. translators: %s: site address.
+#: modules/design-library/class-library-client.php:57
+#, php-format
+msgid "%s does not publish a Design Library."
+msgstr ""
+
+#: modules/design-library/class-library-client.php:88
+msgid "That item could not be read from the demo."
+msgstr ""
+
+#: modules/design-library/class-library-patterns.php:383
+msgid "No address is set for the pattern library."
+msgstr ""
+
+#: modules/design-library/class-library-patterns.php:405
+msgid "That pattern file could not be read as JSON."
+msgstr ""
+
+#: modules/design-library/rest/class-design-library-rest.php:246
+#: modules/design-library/rest/class-design-library-rest.php:335
+#: modules/design-library/rest/class-design-library-rest.php:366
+msgid "That kit is not one this site knows about."
+msgstr ""
+
+#: modules/design-library/rest/class-design-library-rest.php:405
+msgid "This design copies images into the Media Library, and your account is not allowed to upload files. Ask an administrator for upload permission."
+msgstr ""
+
+#: modules/design-library/rest/class-design-library-rest.php:576
+msgid "That item cannot be saved."
+msgstr ""
+
+#: modules/design-library/rest/class-design-library-rest.php:595
+msgid "Your favorites list is full. Remove something from it first."
+msgstr ""
+
+#: modules/editor-options/absolute-position/class-absolute-position-module.php:41
+#: build/absolute-position-editor/index.js:1
+#: modules/editor-options/absolute-position/src/editor/index.js:63
+msgid "Absolute Position"
+msgstr ""
+
+#: modules/editor-options/absolute-position/class-absolute-position-module.php:50
+msgid "Add an Absolute choice to a block’s Position setting, for badges, shapes and overlapping layouts."
+msgstr ""
+
+#: modules/editor-options/tablet-navigation/class-tablet-navigation-module.php:43
+msgid "Tablet Navigation"
+msgstr ""
+
+#: modules/editor-options/tablet-navigation/class-tablet-navigation-module.php:52
+msgid "Show the mobile menu button on tablets as well as phones, so long menus never wrap."
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:39
+#: modules/site-styles/class-site-styles-module.php:219
+msgid "Style Library"
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:46
+msgid "Restyle the whole site with ready-made colours, fonts and spacing, without touching your content."
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:213
+#: modules/site-styles/class-site-styles-module.php:989
+msgid "Your account does not have permission to change this site's styles."
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:224
+msgid "Library"
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:225
+msgid "My Styles"
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:226
+msgid "Fonts"
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:267
+msgid "All styles"
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:268
+#: modules/site-styles/class-style-library.php:71
+msgid "Free"
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:269
+msgid "Pro"
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:288
+msgid "Hover a style to preview it on a live site or import it. Importing copies it into My Styles; it is not applied until you set it there."
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:294
+msgid "The style library could not be read."
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:337
+#: modules/site-styles/class-site-styles-module.php:475
+#: modules/site-styles/class-site-styles-module.php:503
+#: build/demos/index.js:5
+#: modules/demos/src/DemoCard.js:105
+msgid "Preview"
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:342
+msgid "Imported"
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:347
+msgid "Importing…"
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:352
+msgid "Import Style"
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:374
+msgid "Nothing imported yet. Pick something from the Library tab."
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:384
+msgid "Setting a style replaces the theme's colours, fonts, sizes and spacing. Your pages are not touched, so you can switch as often as you like."
+msgstr ""
+
+#. translators: %s: list of what is saved, e.g. "colours, spacing".
+#: modules/site-styles/class-site-styles-module.php:392
+#, php-format
+msgid "The starter site you imported saved its own design for %s in the editor. It sits above any style, so a style you set will not show fully until it is cleared - tick the box below when setting one."
+msgstr ""
+
+#. translators: %s: list of what has been changed, e.g. "colours, spacing".
+#: modules/site-styles/class-site-styles-module.php:394
+#, php-format
+msgid "You have changed %s yourself in the editor. Those changes sit above any style, so a style you set will not show fully until they are cleared - tick the box below when setting one."
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:419
+msgid "Active"
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:437
+#: build/demos/index.js:60
+#: modules/demos/src/steps/FinishStep.js:283
+msgid "Removing…"
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:444
+msgid "Delete Style"
+msgstr ""
+
+#. translators: %s: style name.
+#: modules/site-styles/class-site-styles-module.php:449
+#, php-format
+msgid "Remove \"%s\" from My Styles?"
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:482
+msgid "Applying…"
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:492
+msgid "Reset the starter site's editor design"
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:493
+msgid "Reset my own changes"
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:510
+#: modules/site-styles/class-site-styles-module.php:515
+msgid "Set as site style"
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:529
+msgid "Back to the theme"
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:532
+msgid "Stops using any style and shows the colours, fonts and spacing the theme ships with. Your imported styles are kept, so you can set one again at any time."
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:537
+msgid "Resetting…"
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:546
+msgid "Also reset the starter site's editor design"
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:547
+msgid "Also reset the changes I made in the editor"
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:553
+msgid "Go back to the theme's own styles?"
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:554
+msgid "Reset to theme default"
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:570
+msgid "Fonts downloaded by the styles you have imported, each shown in its own face. Two styles using the same font share one copy."
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:574
+msgid "No fonts have been downloaded yet. Import a style and its fonts arrive with it."
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:589
+msgid "All fonts"
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:626
+msgid "AaBbCc 0123"
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:638
+msgid "Deleting…"
+msgstr ""
+
+#. translators: 1: font name, 2: list of style names.
+#: modules/site-styles/class-site-styles-module.php:652
+#, php-format
+msgid "Delete %1$s? It is still used by %2$s, which will fall back to another font."
+msgstr ""
+
+#. translators: %s: font name.
+#: modules/site-styles/class-site-styles-module.php:658
+#, php-format
+msgid "Delete %s? No imported style uses it."
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:665
+msgid "Delete"
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:673
+msgid "That style brought no fonts of its own."
+msgstr ""
+
+#. translators: %d: number of premium styles.
+#: modules/site-styles/class-site-styles-module.php:704
+#, php-format
+msgid "%d more style is available with PageCore Pro."
+msgid_plural "%d more styles are available with PageCore Pro."
+msgstr[0] ""
+msgstr[1] ""
+
+#: modules/site-styles/class-site-styles-module.php:717
+#: build/demos/index.js:3
+#: build/design-library-editor/index.js:4
+#: build/design-library-editor/index.js:13
+#: modules/demos/src/DemoCard.js:73
+#: modules/design-library/src/editor/components/KitDetail.js:242
+#: modules/design-library/src/editor/components/PatternCard.js:108
+msgid "Upgrade to Pro"
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:781
+msgid "Work"
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:782
+msgid "Studio"
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:783
+msgid "Journal"
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:794
+msgid "Every heading, colour and corner on this page comes from one style."
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:795
+msgid "Switch it"
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:796
+msgid "and the page follows."
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:800
+msgid "Get started"
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:801
+msgid "Learn more"
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:809
+msgid "Body text at the size and leading this style asks for, so the rhythm is the real one."
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:864
+#: build/demos/index.js:2
+#: build/design-library-editor/index.js:2
+#: build/design-library-editor/index.js:6
+#: modules/demos/src/DemoCard.js:43
+#: modules/design-library/src/editor/components/KitCard.js:26
+#: modules/design-library/src/editor/components/PatternCard.js:59
+msgid "Included with PageCore Pro"
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:865
+msgctxt "premium style marker"
+msgid "PRO"
+msgstr ""
+
+#. translators: %s: style name.
+#: modules/site-styles/class-site-styles-module.php:941
+#, php-format
+msgid "\"%s\" is a dark style and your site is light. Every colour will change, but photo overlays, text on photos and backgrounds were designed for your current style and may need adjusting by hand. For a dark site, starting from a dark starter site gives the best result. Set it anyway?"
+msgstr ""
+
+#. translators: %s: style name.
+#: modules/site-styles/class-site-styles-module.php:948
+#, php-format
+msgid "\"%s\" is a light style and your site is dark. Every colour will change, but photo overlays, text on photos and backgrounds were designed for your current style and may need adjusting by hand. For a light site, starting from a light starter site gives the best result. Set it anyway?"
+msgstr ""
+
+#. translators: %s: style name.
+#: modules/site-styles/class-site-styles-module.php:1023
+#, php-format
+msgid "\"%s\" was imported."
+msgstr ""
+
+#. translators: %s: number of font files.
+#: modules/site-styles/class-site-styles-module.php:1030
+#, php-format
+msgid "%s font file was downloaded."
+msgid_plural "%s font files were downloaded."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of font files.
+#: modules/site-styles/class-site-styles-module.php:1038
+#, php-format
+msgid "%s font file could not be downloaded, so that font will fall back to another."
+msgid_plural "%s font files could not be downloaded, so those fonts will fall back to others."
+msgstr[0] ""
+msgstr[1] ""
+
+#: modules/site-styles/class-site-styles-module.php:1060
+msgid "That style is not in My Styles."
+msgstr ""
+
+#. translators: %s: style name.
+#: modules/site-styles/class-site-styles-module.php:1079
+#, php-format
+msgid "\"%s\" is now the site's style."
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:1085
+msgid "The starter site's editor design was reset so it shows fully."
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:1086
+msgid "Your own editor changes were reset so it shows fully."
+msgstr ""
+
+#. translators: %s: style name.
+#: modules/site-styles/class-site-styles-module.php:1108
+#, php-format
+msgid "\"%s\" was removed from My Styles."
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:1113
+msgid "It was the site's style, so the site is back on the theme's own."
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:1116
+msgid "Its fonts are still on the Fonts tab."
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:1131
+msgid "The site is back on the theme's own styles."
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:1137
+msgid "The starter site's editor design was reset too."
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:1138
+msgid "Your own editor changes were reset too."
+msgstr ""
+
+#: modules/site-styles/class-site-styles-module.php:1158
+msgid "That font is not installed."
+msgstr ""
+
+#. translators: 1: font name, 2: number of files.
+#: modules/site-styles/class-site-styles-module.php:1168
+#, php-format
+msgid "%1$s could not be fully deleted: %2$s file could not be removed from the server. It is still on the Fonts tab, so you can try again."
+msgid_plural "%1$s could not be fully deleted: %2$s files could not be removed from the server. It is still on the Fonts tab, so you can try again."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: font name, 2: number of files.
+#: modules/site-styles/class-site-styles-module.php:1185
+#, php-format
+msgid "%1$s was deleted, removing %2$s file."
+msgid_plural "%1$s was deleted, removing %2$s files."
+msgstr[0] ""
+msgstr[1] ""
+
+#: modules/site-styles/class-style-applier.php:776
+msgid "colours"
+msgstr ""
+
+#: modules/site-styles/class-style-applier.php:780
+msgid "typography"
+msgstr ""
+
+#: modules/site-styles/class-style-applier.php:784
+msgid "spacing"
+msgstr ""
+
+#: modules/site-styles/class-style-applier.php:788
+msgid "content widths"
+msgstr ""
+
+#: modules/site-styles/class-style-applier.php:792
+msgid "individual elements and blocks"
+msgstr ""
+
+#: modules/site-styles/class-style-applier.php:796
+msgid "custom CSS"
+msgstr ""
+
+#: modules/site-styles/class-style-applier.php:807
+msgid "other settings"
+msgstr ""
+
+#. translators: %s: style catalogue number, e.g. 003.
+#: modules/site-styles/class-style-library.php:401
+#, php-format
+msgid "Style %s"
+msgstr ""
+
+#: modules/site-styles/class-style-library.php:515
+msgid "That style could not be read from the library."
+msgstr ""
+
+#: build/absolute-position-editor/index.js:1
+#: modules/editor-options/absolute-position/src/editor/index.js:48
+msgid "Takes the block out of the page flow, so it can sit over the content around it."
+msgstr ""
+
+#: build/absolute-position-editor/index.js:1
+#: modules/editor-options/absolute-position/src/editor/index.js:54
+msgid "Set Position to Default to use Absolute. Sticky and Fixed take priority."
+msgstr ""
+
+#: build/absolute-position-editor/index.js:1
+#: modules/editor-options/absolute-position/src/editor/index.js:68
+msgid "Absolute"
+msgstr ""
+
+#: build/demos/index.js:1
+#: build/modules-screen/index.js:1
+#: src/admin/api.js:30
+#: src/admin/api.js:165
+msgid "PageCore could not reach the server."
+msgstr ""
+
+#. translators: %s: demo name.
+#: build/demos/index.js:2
+#: modules/demos/src/DemoCard.js:36
+#, js-format
+msgid "Home page of %s"
+msgstr ""
+
+#: build/demos/index.js:2
+#: modules/demos/src/DemoCard.js:45
+msgctxt "premium demo marker"
+msgid "PRO"
+msgstr ""
+
+#: build/demos/index.js:2
+#: modules/demos/src/DemoCard.js:50
+msgid "No screenshot yet"
+msgstr ""
+
+#. translators: %s: demo name.
+#: build/demos/index.js:3
+#: modules/demos/src/DemoCard.js:67
+#, js-format
+msgid "Upgrade to Pro to import %s (opens in a new tab)"
+msgstr ""
+
+#. translators: %s: demo name.
+#: build/demos/index.js:4
+#: build/demos/index.js:52
+#: build/demos/index.js:64
+#: modules/demos/src/DemoCard.js:82
+#: modules/demos/src/ImportWizard.js:252
+#: modules/demos/src/steps/DecisionsStep.js:422
+#, js-format
+msgid "Import %s"
+msgstr ""
+
+#: build/demos/index.js:4
+#: build/demos/index.js:5
+#: modules/demos/src/DemoCard.js:88
+#: modules/demos/src/WizardSteps.js:24
+msgid "Import"
+msgstr ""
+
+#. translators: %s: demo name.
+#: build/demos/index.js:5
+#: modules/demos/src/DemoCard.js:99
+#, js-format
+msgid "Preview %s (opens in a new tab)"
+msgstr ""
+
+#: build/demos/index.js:5
+#: modules/demos/src/WizardSteps.js:22
+msgid "Check"
+msgstr ""
+
+#: build/demos/index.js:5
+#: modules/demos/src/WizardSteps.js:23
+msgid "Options"
+msgstr ""
+
+#: build/demos/index.js:5
+#: build/demos/index.js:60
+#: build/demos/index.js:64
+#: modules/demos/src/ImportWizard.js:427
+#: modules/demos/src/steps/FinishStep.js:298
+#: modules/demos/src/WizardSteps.js:25
+msgid "Done"
+msgstr ""
+
+#: build/demos/index.js:5
+#: modules/demos/src/steps/PreflightStep.js:42
+msgid "Checking this site…"
+msgstr ""
+
+#: build/demos/index.js:5
+#: modules/demos/src/steps/PreflightStep.js:51
+msgid "The check could not run."
+msgstr ""
+
+#: build/demos/index.js:5
+#: build/design-library-editor/index.js:22
+#: modules/demos/src/steps/PreflightStep.js:55
+#: modules/design-library/src/editor/LibraryModal.js:263
+msgid "Close"
+msgstr ""
+
+#: build/demos/index.js:5
+#: modules/demos/src/steps/PreflightStep.js:113
+msgid "PageCore will set these up for you first:"
+msgstr ""
+
+#. translators: %s: theme name.
+#: build/demos/index.js:6
+#: modules/demos/src/steps/PreflightStep.js:124
+#, js-format
+msgid "The “%s” theme, which this demo is built for, will be installed and activated."
+msgstr ""
+
+#. translators: %s: theme name.
+#: build/demos/index.js:7
+#: modules/demos/src/steps/PreflightStep.js:132
+#, js-format
+msgid "The “%s” theme is already here and will be activated."
+msgstr ""
+
+#. translators: %s: plugin name.
+#: build/demos/index.js:8
+#: modules/demos/src/steps/PreflightStep.js:145
+#, js-format
+msgid "This demo uses the “%s” plugin, which is installed but not active. It can be activated for you: you choose on the next step."
+msgstr ""
+
+#. translators: %s: plugin name.
+#: build/demos/index.js:9
+#: modules/demos/src/steps/PreflightStep.js:153
+#, js-format
+msgid "This demo uses the “%s” plugin. It can be installed and activated for you: you choose on the next step."
+msgstr ""
+
+#. translators: %s: style name, linked to the Style Library.
+#: build/demos/index.js:10
+#: modules/demos/src/steps/PreflightStep.js:166
+#, js-format
+msgid "The “<link>%s</link>” style from the Style Library will be applied, so your site looks like the demo."
+msgstr ""
+
+#. translators: %s: style name.
+#: build/demos/index.js:11
+#: modules/demos/src/steps/PreflightStep.js:198
+#, js-format
+msgid "This demo uses the “%s” style, which comes with PageCore Pro. Your site keeps the theme’s own style, and you can pick another in the Style Library."
+msgstr ""
+
+#. translators: %s: style name.
+#: build/demos/index.js:12
+#: modules/demos/src/steps/PreflightStep.js:203
+#, js-format
+msgid "This demo uses the “%s” style, which is not in your Style Library. Your site keeps the theme’s own style, and you can pick another in the Style Library."
+msgstr ""
+
+#: build/demos/index.js:12
+#: modules/demos/src/steps/PreflightStep.js:218
+msgid "This demo uses a plugin that is not ready on this site, and your account cannot set it up."
+msgid_plural "This demo uses plugins that are not ready on this site, and your account cannot set them up."
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/demos/index.js:12
+#: modules/demos/src/steps/PreflightStep.js:230
+msgid "You can still import: the parts of the demo that need it, such as the contact form, are left out. To include them, ask an administrator to install and activate it first, then import the demo."
+msgid_plural "You can still import: the parts of the demo that need them, such as the contact form, are left out. To include them, ask an administrator to install and activate them first, then import the demo."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of images, 2: estimated minutes.
+#: build/demos/index.js:13
+#: modules/demos/src/steps/PreflightStep.js:255
+#, js-format
+msgid "This is a large demo: %1$d images. Expect it to take around %2$d minutes, and keep the tab open while it runs."
+msgstr ""
+
+#: build/demos/index.js:13
+#: modules/demos/src/steps/PreflightStep.js:267
+msgid "Everything this demo needs is ready on this site."
+msgstr ""
+
+#. translators: 1: number of pages, 2: number of images.
+#: build/demos/index.js:14
+#: modules/demos/src/steps/PreflightStep.js:279
+#, js-format
+msgid "%1$d pages and %2$d images, with the menus, templates, colours and fonts that go with them."
+msgstr ""
+
+#. translators: %s: name of the demo already on the site.
+#: build/demos/index.js:15
+#: modules/demos/src/steps/PreflightStep.js:291
+#, js-format
+msgid "The %s demo is already imported here. Importing this one removes it; the next step shows what goes."
+msgstr ""
+
+#: build/demos/index.js:15
+#: build/design-library-editor/index.js:5
+#: modules/demos/src/steps/PreflightStep.js:303
+#: modules/design-library/src/editor/components/SvgChoice.js:103
+msgid "Cancel"
+msgstr ""
+
+#: build/demos/index.js:15
+#: modules/demos/src/steps/PreflightStep.js:311
+msgid "Next"
+msgstr ""
+
+#. translators: %d: number of pages.
+#: build/demos/index.js:17
+#: modules/demos/src/steps/DecisionsStep.js:34
+#, js-format
+msgid "%d page"
+msgid_plural "%d pages"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of posts.
+#: build/demos/index.js:19
+#: modules/demos/src/steps/DecisionsStep.js:36
+#, js-format
+msgid "%d post"
+msgid_plural "%d posts"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of images.
+#: build/demos/index.js:22
+#: build/demos/index.js:49
+#: modules/demos/src/steps/DecisionsStep.js:39
+#: modules/demos/src/steps/DecisionsStep.js:342
+#, js-format
+msgid "%d image"
+msgid_plural "%d images"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of page templates.
+#: build/demos/index.js:25
+#: modules/demos/src/steps/DecisionsStep.js:43
+#, js-format
+msgid "%d page template"
+msgid_plural "%d page templates"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of header and footer parts.
+#: build/demos/index.js:28
+#: modules/demos/src/steps/DecisionsStep.js:49
+#, js-format
+msgid "%d header or footer part"
+msgid_plural "%d header and footer parts"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of menus.
+#: build/demos/index.js:31
+#: modules/demos/src/steps/DecisionsStep.js:59
+#, js-format
+msgid "%d menu"
+msgid_plural "%d menus"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of saved patterns.
+#: build/demos/index.js:34
+#: modules/demos/src/steps/DecisionsStep.js:63
+#, js-format
+msgid "%d saved pattern"
+msgid_plural "%d saved patterns"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of contact forms.
+#: build/demos/index.js:37
+#: modules/demos/src/steps/DecisionsStep.js:69
+#, js-format
+msgid "%d contact form, with every message sent through it"
+msgid_plural "%d contact forms, with every message sent through them"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of categories and tags.
+#: build/demos/index.js:40
+#: modules/demos/src/steps/DecisionsStep.js:87
+#, js-format
+msgid "%d category or tag"
+msgid_plural "%d categories and tags"
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/demos/index.js:40
+#: modules/demos/src/steps/DecisionsStep.js:100
+msgid "Any comments left on those pages and posts"
+msgstr ""
+
+#. translators: %s: comma separated plugin names.
+#: build/demos/index.js:41
+#: modules/demos/src/steps/DecisionsStep.js:146
+#, js-format
+msgid "Install and activate %s"
+msgstr ""
+
+#. translators: %s: comma separated plugin names.
+#: build/demos/index.js:42
+#: modules/demos/src/steps/DecisionsStep.js:151
+#, js-format
+msgid "Activate %s"
+msgstr ""
+
+#. translators: %s: name of the demo already on the site.
+#: build/demos/index.js:43
+#: modules/demos/src/steps/DecisionsStep.js:188
+#, js-format
+msgid "The %s demo is currently on this site"
+msgstr ""
+
+#. translators: 1: name of the demo already on the site, 2: name of the demo being imported.
+#: build/demos/index.js:44
+#: modules/demos/src/steps/DecisionsStep.js:200
+#, js-format
+msgid "If you import %2$s, everything that was imported for the %1$s demo is removed from this site first."
+msgstr ""
+
+#: build/demos/index.js:44
+#: modules/demos/src/steps/DecisionsStep.js:209
+msgid "These go, and the new demo takes their place:"
+msgstr ""
+
+#: build/demos/index.js:44
+#: modules/demos/src/steps/DecisionsStep.js:222
+msgid "The colours, fonts and spacing in the Styles panel"
+msgstr ""
+
+#: build/demos/index.js:44
+#: modules/demos/src/steps/DecisionsStep.js:228
+msgid "The front page, site title and the other settings the demo set"
+msgstr ""
+
+#: build/demos/index.js:44
+#: modules/demos/src/steps/DecisionsStep.js:235
+msgid "Any changes you made to those pages go with them, and so do menu items that link to them. Your own pages, posts and forms stay, though they can lose links or images that pointed at what is removed. Once the import starts this cannot be undone."
+msgstr ""
+
+#. translators: %s: name of the demo already on the site.
+#: build/demos/index.js:45
+#: modules/demos/src/steps/DecisionsStep.js:246
+#, js-format
+msgid "I agree: remove the %s demo and import this one."
+msgstr ""
+
+#. translators: %d: number of SVG icons.
+#: build/demos/index.js:46
+#: modules/demos/src/steps/DecisionsStep.js:263
+#, js-format
+msgid "This demo has %d SVG icon"
+msgid_plural "This demo has %d SVG icons"
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/demos/index.js:46
+#: modules/demos/src/steps/DecisionsStep.js:273
+msgid "WordPress does not allow SVG uploads on this site."
+msgstr ""
+
+#: build/demos/index.js:46
+#: modules/demos/src/steps/DecisionsStep.js:283
+msgid "Use SVG, cleaned first (recommended)"
+msgstr ""
+
+#: build/demos/index.js:46
+#: modules/demos/src/steps/DecisionsStep.js:290
+msgid "Use PNG versions"
+msgstr ""
+
+#: build/demos/index.js:46
+#: modules/demos/src/steps/DecisionsStep.js:300
+msgid "Your upload settings stay the same."
+msgstr ""
+
+#: build/demos/index.js:46
+#: modules/demos/src/steps/DecisionsStep.js:304
+msgid "Icons without a PNG version get a placeholder."
+msgstr ""
+
+#: build/demos/index.js:46
+#: modules/demos/src/steps/DecisionsStep.js:310
+msgid "Asked once: change it in PageCore > Settings > Advanced."
+msgstr ""
+
+#: build/demos/index.js:46
+#: modules/demos/src/steps/DecisionsStep.js:321
+msgid "What gets imported"
+msgstr ""
+
+#. translators: 1: number of pages and posts, e.g. "5 pages and posts", 2: number of images, e.g. "48 images".
+#: build/demos/index.js:47
+#: modules/demos/src/steps/DecisionsStep.js:326
+#, js-format
+msgid "%1$s, %2$s, menus, page templates, header and footer, the colours, fonts and spacing, and the front page, site title and permalinks."
+msgstr ""
+
+#. translators: %d: number of pages.
+#: build/demos/index.js:48
+#: modules/demos/src/steps/DecisionsStep.js:332
+#, js-format
+msgid "%d page and post"
+msgid_plural "%d pages and posts"
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/demos/index.js:49
+#: modules/demos/src/steps/DecisionsStep.js:355
+msgid "Nothing on your site is removed."
+msgstr ""
+
+#. translators: %s: theme name.
+#: build/demos/index.js:50
+#: modules/demos/src/steps/DecisionsStep.js:369
+#, js-format
+msgid "First the %s theme is installed and activated: the demo is built for it."
+msgstr ""
+
+#. translators: %s: theme name.
+#: build/demos/index.js:51
+#: modules/demos/src/steps/DecisionsStep.js:377
+#, js-format
+msgid "First the %s theme is activated: the demo is built for it."
+msgstr ""
+
+#: build/demos/index.js:51
+#: modules/demos/src/steps/DecisionsStep.js:390
+msgid "For the contact form. Untick to import without it."
+msgstr ""
+
+#: build/demos/index.js:51
+#: build/design-library-editor/index.js:11
+#: modules/demos/src/steps/DecisionsStep.js:402
+#: modules/design-library/src/editor/components/KitDetail.js:105
+msgid "Back"
+msgstr ""
+
+#: build/demos/index.js:51
+#: modules/demos/src/steps/DecisionsStep.js:419
+msgid "Starting…"
+msgstr ""
+
+#: build/demos/index.js:52
+#: modules/demos/src/steps/ProgressStep.js:36
+msgid "Importing. Keep this tab open and leave it on screen."
+msgstr ""
+
+#: build/demos/index.js:52
+#: modules/demos/src/steps/ProgressStep.js:42
+msgid "Do not refresh, do not use the Back button, and do not close this tab. The import runs from your browser, and leaving this page will stop it partway through."
+msgstr ""
+
+#: build/demos/index.js:52
+#: modules/demos/src/steps/ProgressStep.js:67
+msgid "Import progress"
+msgstr ""
+
+#. translators: 1: current batch, 2: total batches.
+#: build/demos/index.js:53
+#: modules/demos/src/steps/ProgressStep.js:79
+#, js-format
+msgid "(%1$d of %2$d)"
+msgstr ""
+
+#: build/demos/index.js:53
+#: modules/demos/src/steps/ProgressStep.js:114
+msgid "Stopping…"
+msgstr ""
+
+#: build/demos/index.js:53
+#: modules/demos/src/steps/ProgressStep.js:115
+msgid "Stop the import"
+msgstr ""
+
+#. translators: %s: demo name.
+#: build/demos/index.js:54
+#: modules/demos/src/steps/FinishStep.js:51
+#, js-format
+msgid "%s is imported."
+msgstr ""
+
+#: build/demos/index.js:54
+#: modules/demos/src/steps/FinishStep.js:60
+msgid "Import stopped."
+msgstr ""
+
+#: build/demos/index.js:54
+#: modules/demos/src/steps/FinishStep.js:62
+msgid "Everything imported so far is still here. You can remove it below, which deletes only what this import created and what depends on it."
+msgstr ""
+
+#: build/demos/index.js:54
+#: modules/demos/src/steps/FinishStep.js:72
+msgid "The import could not finish."
+msgstr ""
+
+#: build/demos/index.js:54
+#: modules/demos/src/steps/FinishStep.js:75
+msgid "What was imported before it stopped is still here and can be removed below."
+msgstr ""
+
+#. translators: %d: number of items imported.
+#: build/demos/index.js:55
+#: modules/demos/src/steps/FinishStep.js:85
+#, js-format
+msgid "%d item imported."
+msgid_plural "%d items imported."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of items.
+#: build/demos/index.js:56
+#: modules/demos/src/steps/FinishStep.js:100
+#, js-format
+msgid "%d item could not be imported"
+msgid_plural "%d items could not be imported"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of items.
+#: build/demos/index.js:57
+#: modules/demos/src/steps/FinishStep.js:122
+#, js-format
+msgid "%d thing worth knowing about"
+msgid_plural "%d things worth knowing about"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: style name.
+#: build/demos/index.js:58
+#: modules/demos/src/steps/FinishStep.js:150
+#, js-format
+msgid "The “%s” style is active now."
+msgstr ""
+
+#: build/demos/index.js:58
+#: modules/demos/src/steps/FinishStep.js:154
+msgid "Colours, fonts and spacing come from the Style Library, so you can give the whole site a new look in one click."
+msgstr ""
+
+#: build/demos/index.js:58
+#: modules/demos/src/steps/FinishStep.js:160
+msgid "View more styles"
+msgstr ""
+
+#. translators: %s: style name.
+#: build/demos/index.js:59
+#: modules/demos/src/steps/FinishStep.js:173
+#, js-format
+msgid "This demo was designed with the “%s” style, which comes with PageCore Pro. Your site is using the theme’s own style."
+msgstr ""
+
+#. translators: %s: style name.
+#: build/demos/index.js:60
+#: modules/demos/src/steps/FinishStep.js:178
+#, js-format
+msgid "This demo was designed with the “%s” style, which is not in your Style Library. Your site is using the theme’s own style."
+msgstr ""
+
+#: build/demos/index.js:60
+#: modules/demos/src/steps/FinishStep.js:186
+msgid "Choose a style"
+msgstr ""
+
+#: build/demos/index.js:60
+#: modules/demos/src/steps/FinishStep.js:197
+msgid "Get PageCore Pro"
+msgstr ""
+
+#: build/demos/index.js:60
+#: modules/demos/src/steps/FinishStep.js:206
+msgid "What next"
+msgstr ""
+
+#: build/demos/index.js:60
+#: modules/demos/src/steps/FinishStep.js:216
+msgid "View your site"
+msgstr ""
+
+#: build/demos/index.js:60
+#: modules/demos/src/steps/FinishStep.js:219
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: build/demos/index.js:60
+#: modules/demos/src/steps/FinishStep.js:227
+msgid "Edit your pages"
+msgstr ""
+
+#: build/demos/index.js:60
+#: modules/demos/src/steps/FinishStep.js:235
+msgid "Try another look in the Style Library"
+msgstr ""
+
+#: build/demos/index.js:60
+#: modules/demos/src/steps/FinishStep.js:246
+msgid "Change colours and fonts"
+msgstr ""
+
+#: build/demos/index.js:60
+#: modules/demos/src/steps/FinishStep.js:254
+msgid "A short, honest review on WordPress.org helps other people find PageCore."
+msgstr ""
+
+#: build/demos/index.js:60
+#: modules/demos/src/steps/FinishStep.js:259
+msgid "Write a review"
+msgstr ""
+
+#: build/demos/index.js:60
+#: modules/demos/src/steps/FinishStep.js:266
+msgid "This removes everything this unfinished import created, with what depends on it, such as comments on its pages, messages sent through its forms and menu items that link to it, and puts your site settings back. Content the import did not create is not deleted."
+msgstr ""
+
+#: build/demos/index.js:60
+#: modules/demos/src/steps/FinishStep.js:286
+msgid "Yes, remove it"
+msgstr ""
+
+#: build/demos/index.js:60
+#: modules/demos/src/steps/FinishStep.js:287
+msgid "Remove what was imported"
+msgstr ""
+
+#. translators: %s: demo name.
+#: build/demos/index.js:61
+#: modules/demos/src/ImportWizard.js:363
+#, js-format
+msgid "Step 1 of 4: check %s"
+msgstr ""
+
+#: build/demos/index.js:61
+#: modules/demos/src/ImportWizard.js:366
+msgid "Step 2 of 4: your options"
+msgstr ""
+
+#: build/demos/index.js:61
+#: modules/demos/src/ImportWizard.js:367
+msgid "Step 3 of 4: importing"
+msgstr ""
+
+#: build/demos/index.js:61
+#: modules/demos/src/ImportWizard.js:368
+msgid "Step 4 of 4: done"
+msgstr ""
+
+#. translators: 1: plugin name, 2: reason.
+#: build/demos/index.js:62
+#: modules/demos/src/ImportWizard.js:205
+#, js-format
+msgid "WordPress could not get %1$s ready: %2$s Try again, or untick it to import without it."
+msgstr ""
+
+#. translators: %s: the import button's label, e.g. "Import Corporate 1".
+#: build/demos/index.js:63
+#: modules/demos/src/ImportWizard.js:246
+#, js-format
+msgid "PageCore could not connect just now, so nothing was imported. This is usually a short connection problem: check your internet connection, then click “%s” to try again."
+msgstr ""
+
+#. translators: %s: date and time.
+#: build/demos/index.js:65
+#: modules/demos/src/DemosScreen.js:112
+#, js-format
+msgid "Library synced %s"
+msgstr ""
+
+#: build/demos/index.js:65
+#: modules/demos/src/DemosScreen.js:26
+msgid "never"
+msgstr ""
+
+#: build/demos/index.js:65
+#: modules/demos/src/DemosScreen.js:123
+msgid "Syncing…"
+msgstr ""
+
+#: build/demos/index.js:65
+#: modules/demos/src/DemosScreen.js:124
+msgid "Sync library"
+msgstr ""
+
+#: build/demos/index.js:65
+#: modules/demos/src/DemosScreen.js:130
+msgid "Import a complete demo: pages, images, menus, templates, and the colours, fonts and spacing that go with them. Removing a demo deletes only what PageCore imported, with what depends on it."
+msgstr ""
+
+#. translators: 1: site address, 2: reason.
+#: build/demos/index.js:66
+#: modules/demos/src/DemosScreen.js:150
+#, js-format
+msgid "Could not read %1$s: %2$s"
+msgstr ""
+
+#: build/demos/index.js:66
+#: modules/demos/src/DemosScreen.js:160
+msgid "An import was interrupted."
+msgstr ""
+
+#. translators: 1: demo name, 2: percent complete.
+#: build/demos/index.js:67
+#: modules/demos/src/DemosScreen.js:165
+#, js-format
+msgid "The %1$s import stopped at %2$d%%. You can carry on from where it stopped, or remove what was imported and start again. Removing deletes only what this import created and what depends on it."
+msgstr ""
+
+#: build/demos/index.js:67
+#: modules/demos/src/DemosScreen.js:178
+msgid "Carry on"
+msgstr ""
+
+#. translators: %s: demo name.
+#: build/demos/index.js:68
+#: modules/demos/src/DemosScreen.js:187
+#, js-format
+msgid "The %s demo is imported on this site. Importing another replaces it."
+msgstr ""
+
+#: build/demos/index.js:68
+#: modules/demos/src/DemosScreen.js:198
+msgid "No demos yet. Press Sync library to read them from the demo sites."
+msgstr ""
+
+#: build/demos/index.js:68
+#: modules/demos/src/DemosScreen.js:207
+msgid "Reading demos…"
+msgstr ""
+
+#. translators: 1: demo name, 2: reason it failed.
+#: build/design-library-editor/index.js:2
+#: modules/design-library/src/editor/components/SyncNotices.js:36
+#, js-format
+msgid "%1$s could not be read, so it is missing below or out of date. %2$s"
+msgstr ""
+
+#: build/design-library-editor/index.js:2
+#: modules/design-library/src/editor/components/ThemeNotice.js:35
+msgid "Go to Themes"
+msgstr ""
+
+#: build/design-library-editor/index.js:2
+#: modules/design-library/src/editor/components/ThemeNotice.js:41
+msgid "These designs are made for the PageCore theme. With your current theme, spacing and colours may look different from the previews."
+msgstr ""
+
+#: build/design-library-editor/index.js:2
+#: modules/design-library/src/editor/data/schemes.js:19
+msgid "Default"
+msgstr ""
+
+#: build/design-library-editor/index.js:2
+#: modules/design-library/src/editor/data/schemes.js:20
+msgid "Soft"
+msgstr ""
+
+#: build/design-library-editor/index.js:2
+#: modules/design-library/src/editor/data/schemes.js:21
+msgid "Dark"
+msgstr ""
+
+#: build/design-library-editor/index.js:2
+#: modules/design-library/src/editor/data/schemes.js:22
+msgid "Accent"
+msgstr ""
+
+#: build/design-library-editor/index.js:2
+#: build/design-library-editor/index.js:16
+#: build/design-library-editor/index.js:17
+#: modules/design-library/src/editor/tabs/FavoritesTab.js:202
+#: modules/design-library/src/editor/tabs/KitsTab.js:108
+#: modules/design-library/src/editor/tabs/Sidebar.js:43
+msgid "Search…"
+msgstr ""
+
+#: build/design-library-editor/index.js:2
+#: modules/design-library/src/editor/tabs/Sidebar.js:44
+msgid "Search patterns"
+msgstr ""
+
+#: build/design-library-editor/index.js:2
+#: modules/design-library/src/editor/tabs/Sidebar.js:86
+msgid "Styles:"
+msgstr ""
+
+#: build/design-library-editor/index.js:2
+#: modules/design-library/src/editor/components/PatternCard.js:61
+msgctxt "premium pattern marker"
+msgid "PRO"
+msgstr ""
+
+#. translators: %s: name of the pattern, page or site being saved.
+#: build/design-library-editor/index.js:3
+#: build/design-library-editor/index.js:9
+#: build/design-library-editor/index.js:15
+#: modules/design-library/src/editor/components/KitCard.js:78
+#: modules/design-library/src/editor/components/PageCard.js:65
+#: modules/design-library/src/editor/components/PatternCard.js:84
+#, js-format
+msgid "Remove %s from favorites"
+msgstr ""
+
+#. translators: %s: name of the pattern, page or site being saved.
+#: build/design-library-editor/index.js:4
+#: build/design-library-editor/index.js:10
+#: build/design-library-editor/index.js:16
+#: modules/design-library/src/editor/components/KitCard.js:86
+#: modules/design-library/src/editor/components/PageCard.js:73
+#: modules/design-library/src/editor/components/PatternCard.js:92
+#, js-format
+msgid "Add %s to favorites"
+msgstr ""
+
+#: build/design-library-editor/index.js:4
+#: modules/design-library/src/editor/components/PatternCard.js:119
+msgid "Insert"
+msgstr ""
+
+#: build/design-library-editor/index.js:4
+#: modules/design-library/src/editor/components/SvgChoice.js:62
+msgid "Use the SVG icons?"
+msgstr ""
+
+#. translators: %d: number of SVG icons.
+#: build/design-library-editor/index.js:5
+#: modules/design-library/src/editor/components/SvgChoice.js:67
+#, js-format
+msgid "This design uses %d SVG icon, and this site does not allow SVG uploads."
+msgid_plural "This design uses %d SVG icons, and this site does not allow SVG uploads."
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/design-library-editor/index.js:5
+#: modules/design-library/src/editor/components/SvgChoice.js:77
+msgid "PageCore can copy these icons into your media library, cleaned first, without changing which files your site accepts as uploads. Or it can use a placeholder icon in their place, for you to replace with your own. Your answer is remembered, and you can change it under PageCore > Settings."
+msgstr ""
+
+#: build/design-library-editor/index.js:5
+#: modules/design-library/src/editor/components/SvgChoice.js:89
+msgid "Use SVG icons"
+msgstr ""
+
+#: build/design-library-editor/index.js:5
+#: modules/design-library/src/editor/components/SvgChoice.js:96
+msgid "Use placeholder icons"
+msgstr ""
+
+#: build/design-library-editor/index.js:5
+#: modules/design-library/src/editor/data/insert.js:307
+msgid "Undo"
+msgstr ""
+
+#: build/design-library-editor/index.js:5
+#: build/design-library-editor/index.js:16
+#: modules/design-library/src/editor/tabs/FavoritesTab.js:25
+#: modules/design-library/src/editor/tabs/PatternsTab.js:59
+msgid "All"
+msgstr ""
+
+#: build/design-library-editor/index.js:5
+#: build/design-library-editor/index.js:16
+#: modules/design-library/src/editor/tabs/FavoritesTab.js:145
+#: modules/design-library/src/editor/tabs/PatternsTab.js:108
+msgid "That pattern could not be inserted."
+msgstr ""
+
+#. translators: %s: pattern name.
+#: build/design-library-editor/index.js:6
+#: build/design-library-editor/index.js:17
+#: modules/design-library/src/editor/tabs/FavoritesTab.js:158
+#: modules/design-library/src/editor/tabs/PatternsTab.js:121
+#, js-format
+msgid "Inserting the %s pattern…"
+msgstr ""
+
+#: build/design-library-editor/index.js:6
+#: modules/design-library/src/editor/tabs/PatternsTab.js:150
+msgid "No patterns yet"
+msgstr ""
+
+#: build/design-library-editor/index.js:6
+#: modules/design-library/src/editor/tabs/PatternsTab.js:151
+msgid "No patterns have been published yet. Press refresh once the pattern library has something in it."
+msgstr ""
+
+#: build/design-library-editor/index.js:6
+#: build/design-library-editor/index.js:16
+#: build/design-library-editor/index.js:17
+#: modules/design-library/src/editor/tabs/FavoritesTab.js:219
+#: modules/design-library/src/editor/tabs/KitsTab.js:135
+#: modules/design-library/src/editor/tabs/PatternsTab.js:163
+msgid "Nothing matches"
+msgstr ""
+
+#: build/design-library-editor/index.js:6
+#: modules/design-library/src/editor/tabs/PatternsTab.js:164
+msgid "No pattern in this category matches what you searched for."
+msgstr ""
+
+#: build/design-library-editor/index.js:6
+#: modules/design-library/src/editor/components/KitCard.js:28
+msgctxt "premium kit marker"
+msgid "PRO"
+msgstr ""
+
+#. translators: %s: kit name.
+#: build/design-library-editor/index.js:7
+#: modules/design-library/src/editor/components/KitCard.js:45
+#, js-format
+msgid "Open the %s kit"
+msgstr ""
+
+#. translators: %d: number of pages.
+#: build/design-library-editor/index.js:8
+#: modules/design-library/src/editor/components/KitCard.js:59
+#, js-format
+msgid "%d Template"
+msgid_plural "%d Templates"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: page name.
+#: build/design-library-editor/index.js:11
+#: modules/design-library/src/editor/components/KitDetail.js:93
+#, js-format
+msgid "Inserting the %s template…"
+msgstr ""
+
+#. translators: %s: page name.
+#: build/design-library-editor/index.js:12
+#: modules/design-library/src/editor/components/KitDetail.js:125
+#, js-format
+msgid "The %s page"
+msgstr ""
+
+#: build/design-library-editor/index.js:12
+#: modules/design-library/src/editor/components/KitDetail.js:131
+msgid "No screenshot"
+msgstr ""
+
+#: build/design-library-editor/index.js:12
+#: modules/design-library/src/editor/components/KitDetail.js:132
+msgid "This page has no image in the kit folder yet."
+msgstr ""
+
+#. translators: %d: number of pages.
+#: build/design-library-editor/index.js:13
+#: modules/design-library/src/editor/components/KitDetail.js:145
+#, js-format
+msgid "Pages (%d)"
+msgstr ""
+
+#: build/design-library-editor/index.js:13
+#: build/modules-screen/index.js:1
+#: modules/design-library/src/editor/components/KitDetail.js:155
+#: src/modules-screen/ModuleCard.js:201
+msgid "Saved"
+msgstr ""
+
+#: build/design-library-editor/index.js:13
+#: modules/design-library/src/editor/components/KitDetail.js:156
+msgid "Add to favorites"
+msgstr ""
+
+#: build/design-library-editor/index.js:13
+#: modules/design-library/src/editor/components/KitDetail.js:203
+msgid "Remove this page from favorites"
+msgstr ""
+
+#: build/design-library-editor/index.js:13
+#: modules/design-library/src/editor/components/KitDetail.js:207
+msgid "Add this page to favorites"
+msgstr ""
+
+#: build/design-library-editor/index.js:13
+#: modules/design-library/src/editor/components/KitDetail.js:230
+msgid "Live Preview"
+msgstr ""
+
+#: build/design-library-editor/index.js:13
+#: modules/design-library/src/editor/components/KitDetail.js:79
+msgid "That template could not be inserted."
+msgstr ""
+
+#: build/design-library-editor/index.js:13
+#: modules/design-library/src/editor/components/KitDetail.js:253
+msgid "Inserting…"
+msgstr ""
+
+#: build/design-library-editor/index.js:13
+#: modules/design-library/src/editor/components/KitDetail.js:254
+msgid "Insert Template"
+msgstr ""
+
+#. translators: %s: page name.
+#: build/design-library-editor/index.js:14
+#: modules/design-library/src/editor/components/PageCard.js:41
+#, js-format
+msgid "Open the %s page"
+msgstr ""
+
+#: build/design-library-editor/index.js:16
+#: modules/design-library/src/editor/tabs/KitsTab.js:109
+msgid "Search pages and sites"
+msgstr ""
+
+#: build/design-library-editor/index.js:16
+#: modules/design-library/src/editor/tabs/KitsTab.js:122
+msgid "No kits yet"
+msgstr ""
+
+#: build/design-library-editor/index.js:16
+#: modules/design-library/src/editor/tabs/KitsTab.js:123
+msgid "A kit is a demo site with its pages. Press refresh to sync the library from the demo sites the Starter Sites screen lists."
+msgstr ""
+
+#: build/design-library-editor/index.js:16
+#: modules/design-library/src/editor/tabs/KitsTab.js:136
+msgid "No page or site matches what you searched for."
+msgstr ""
+
+#: build/design-library-editor/index.js:16
+#: build/design-library-editor/index.js:17
+#: modules/design-library/src/editor/tabs/FavoritesTab.js:27
+#: modules/design-library/src/editor/tabs/FavoritesTab.js:260
+#: modules/design-library/src/editor/tabs/KitsTab.js:145
+msgid "Pages"
+msgstr ""
+
+#: build/design-library-editor/index.js:16
+#: modules/design-library/src/editor/tabs/KitsTab.js:170
+msgid "Sites"
+msgstr ""
+
+#: build/design-library-editor/index.js:16
+#: modules/design-library/src/editor/tabs/FavoritesTab.js:26
+msgid "Pattern"
+msgstr ""
+
+#: build/design-library-editor/index.js:16
+#: build/design-library-editor/index.js:17
+#: modules/design-library/src/editor/LibraryModal.js:34
+#: modules/design-library/src/editor/tabs/FavoritesTab.js:28
+#: modules/design-library/src/editor/tabs/FavoritesTab.js:238
+msgid "Site Kits"
+msgstr ""
+
+#: build/design-library-editor/index.js:17
+#: modules/design-library/src/editor/tabs/FavoritesTab.js:187
+msgid "My Favorites"
+msgstr ""
+
+#: build/design-library-editor/index.js:17
+#: modules/design-library/src/editor/tabs/FavoritesTab.js:195
+msgid "Filter by type"
+msgstr ""
+
+#: build/design-library-editor/index.js:17
+#: modules/design-library/src/editor/tabs/FavoritesTab.js:203
+msgid "Search favorites"
+msgstr ""
+
+#: build/design-library-editor/index.js:17
+#: modules/design-library/src/editor/tabs/FavoritesTab.js:220
+msgid "Nothing saved yet"
+msgstr ""
+
+#: build/design-library-editor/index.js:17
+#: modules/design-library/src/editor/tabs/FavoritesTab.js:224
+msgid "Nothing you have saved matches what you searched for."
+msgstr ""
+
+#: build/design-library-editor/index.js:17
+#: modules/design-library/src/editor/tabs/FavoritesTab.js:228
+msgid "Press the heart on a pattern, page or kit and it is kept here for you."
+msgstr ""
+
+#: build/design-library-editor/index.js:17
+#: modules/design-library/src/editor/LibraryModal.js:33
+#: modules/design-library/src/editor/tabs/FavoritesTab.js:286
+msgid "Patterns"
+msgstr ""
+
+#: build/design-library-editor/index.js:17
+#: modules/design-library/src/editor/LibraryModal.js:35
+msgid "Favorites"
+msgstr ""
+
+#. translators: 1: pattern or page name. 2: number of images.
+#: build/design-library-editor/index.js:18
+#: modules/design-library/src/editor/LibraryModal.js:107
+#, js-format
+msgid "%1$s inserted, with %2$d image copied to your media library."
+msgid_plural "%1$s inserted, with %2$d images copied to your media library."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: pattern or page name.
+#: build/design-library-editor/index.js:19
+#: modules/design-library/src/editor/LibraryModal.js:118
+#, js-format
+msgid "%s inserted."
+msgstr ""
+
+#. translators: %d: number of icons.
+#: build/design-library-editor/index.js:20
+#: modules/design-library/src/editor/LibraryModal.js:127
+#, js-format
+msgid "%d SVG icon is shown as a placeholder for you to replace."
+msgid_plural "%d SVG icons are shown as a placeholder for you to replace."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of images.
+#: build/design-library-editor/index.js:21
+#: modules/design-library/src/editor/LibraryModal.js:147
+#, js-format
+msgid "%d image could not be copied to your media library, so a placeholder image is shown in its place. Replace it with an image of your own."
+msgid_plural "%d images could not be copied to your media library, so a placeholder image is shown in their place. Replace them with images of your own."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name, such as WPForms Lite.
+#: build/design-library-editor/index.js:22
+#: modules/design-library/src/editor/LibraryModal.js:166
+#, js-format
+msgid "This page has a contact form block that needs %1$s. Install and activate %1$s, then choose your form in that block. Until then the block shows as unsupported and visitors see nothing in its place."
+msgstr ""
+
+#: build/design-library-editor/index.js:22
+#: modules/design-library/src/editor/LibraryButton.js:37
+#: modules/design-library/src/editor/LibraryModal.js:214
+#: modules/design-library/src/editor/LibraryModal.js:225
+msgid "PageCore Library"
+msgstr ""
+
+#: build/design-library-editor/index.js:22
+#: modules/design-library/src/editor/LibraryModal.js:230
+msgid "PageCore Library sections"
+msgstr ""
+
+#: build/design-library-editor/index.js:22
+#: modules/design-library/src/editor/LibraryModal.js:257
+msgid "Refresh the library"
+msgstr ""
+
+#: build/design-library-editor/index.js:22
+#: modules/design-library/src/editor/change-design/ChangeDesignPanel.js:104
+msgid "Change design"
+msgstr ""
+
+#: build/design-library-editor/index.js:22
+#: modules/design-library/src/editor/change-design/ChangeDesignPanel.js:110
+msgid "Add below (keep this section)"
+msgstr ""
+
+#. translators: %s: the undo keyboard shortcut, Ctrl+Z or ⌘Z.
+#: build/design-library-editor/index.js:23
+#: modules/design-library/src/editor/change-design/ChangeDesignPanel.js:120
+#, js-format
+msgid "Changing the design brings its sample text. Press %s to undo."
+msgstr ""
+
+#: build/design-library-editor/index.js:23
+#: modules/design-library/src/editor/change-design/ChangeDesignPanel.js:180
+msgid "No other designs of this type yet."
+msgstr ""
+
+#: build/design-library-editor/index.js:23
+#: modules/design-library/src/editor/data/insert.js:388
+msgid "Design added below."
+msgstr ""
+
+#: build/design-library-editor/index.js:23
+#: modules/design-library/src/editor/data/insert.js:417
+msgid "Design changed."
+msgstr ""
+
+#: build/design-library-editor/index.js:23
+#: modules/design-library/src/editor/change-design/ChangeDesignPanel.js:200
+msgid "The design could not be changed. Please try again."
+msgstr ""
+
+#. translators: %s: design name.
+#: build/design-library-editor/index.js:24
+#: modules/design-library/src/editor/change-design/ChangeDesignPanel.js:254
+#, js-format
+msgid "%s · current"
+msgstr ""
+
+#: build/modules-screen/index.js:1
+#: src/modules-screen/ModuleCard.js:100
+msgid "This module cannot run on this site."
+msgstr ""
+
+#: build/modules-screen/index.js:1
+#: src/modules-screen/ModuleCard.js:213
+msgid "Open"
+msgstr ""
+
+#: build/modules-screen/index.js:1
+#: src/modules-screen/DataPanel.js:46
+msgid "Remove Data on Delete"
+msgstr ""
+
+#: build/modules-screen/index.js:1
+#: src/modules-screen/DataPanel.js:55
+msgid "When PageCore is deleted from the Plugins screen, also remove its settings, the demos it imported with what depends on them, and the fonts it downloaded. Content PageCore did not import stays."
+msgstr ""
+
+#: build/modules-screen/index.js:1
+#: src/modules-screen/DataPanel.js:75
+msgid "On: deleting the plugin will also delete the pages, images, menus, templates and contact forms its demo imports created, with the comments on those pages, the messages sent through those forms and any changes you made to them."
+msgstr ""
+
+#: build/modules-screen/index.js:1
+#: src/modules-screen/SvgPanel.js:50
+msgid "SVG Icons"
+msgstr ""
+
+#: build/modules-screen/index.js:1
+#: src/modules-screen/SvgPanel.js:60
+msgid "Use the SVG icons that come with starter sites and designs. Each one is cleaned of anything unsafe before it is saved. With this off, a PNG or a placeholder icon is used instead."
+msgstr ""
+
+#: build/modules-screen/index.js:1
+#: src/modules-screen/SvgPanel.js:104
+msgid "This site already accepts SVG uploads, so the icons are used. PageCore does not control that setting."
+msgstr ""
+
+#: build/modules-screen/index.js:1
+#: src/modules-screen/SvgPanel.js:125
+msgid "This does not change which files your site accepts as uploads."
+msgstr ""
+
+#: build/modules-screen/index.js:1
+#: src/modules-screen/SvgPanel.js:115
+msgid "Not chosen yet. PageCore asks the first time a starter site or a design has SVG icons."
+msgstr ""
+
+#. translators: %s: theme name, wrapped in a link to its page.
+#: build/modules-screen/index.js:2
+#: src/modules-screen/ThemeNotice.js:44
+#, js-format
+msgid "The <a>%s</a> theme is required and is not installed. The Style Library and other features need it to work."
+msgstr ""
+
+#. translators: %s: theme name, wrapped in a link to its page.
+#: build/modules-screen/index.js:3
+#: src/modules-screen/ThemeNotice.js:52
+#, js-format
+msgid "The <a>%s</a> theme is required and is installed but not active. The Style Library and other features need it to work."
+msgstr ""
+
+#. translators: %s: theme name.
+#: build/modules-screen/index.js:4
+#: src/modules-screen/ThemeNotice.js:66
+#, js-format
+msgid "%s (opens in a new tab)"
+msgstr ""
+
+#: build/modules-screen/index.js:4
+#: src/modules-screen/ThemeNotice.js:105
+msgid "Installing…"
+msgstr ""
+
+#: build/modules-screen/index.js:4
+#: src/modules-screen/ThemeNotice.js:106
+msgid "Activating…"
+msgstr ""
+
+#: build/modules-screen/index.js:4
+#: src/modules-screen/ThemeNotice.js:109
+msgid "Install and activate"
+msgstr ""
+
+#: build/modules-screen/index.js:4
+#: src/modules-screen/ThemeNotice.js:110
+msgid "Activate"
+msgstr ""
+
+#: build/modules-screen/index.js:4
+#: src/modules-screen/ThemeNotice.js:115
+msgid "Ask a site administrator to install and activate it."
+msgstr ""
+
+#: build/modules-screen/index.js:4
+#: src/modules-screen/ModulesScreen.js:31
+msgid "Content & Design"
+msgstr ""
+
+#: build/modules-screen/index.js:4
+#: src/modules-screen/ModulesScreen.js:32
+msgid "Build pages from starter sites, ready-made sections and site-wide styles."
+msgstr ""
+
+#: build/modules-screen/index.js:4
+#: src/modules-screen/ModulesScreen.js:40
+msgid "Editor"
+msgstr ""
+
+#: build/modules-screen/index.js:4
+#: src/modules-screen/ModulesScreen.js:41
+msgid "Extra options for blocks in the editor."
+msgstr ""
+
+#: build/modules-screen/index.js:4
+#: src/modules-screen/ModulesScreen.js:152
+msgid "Module switched on."
+msgstr ""
+
+#: build/modules-screen/index.js:4
+#: src/modules-screen/ModulesScreen.js:153
+msgid "Module switched off. Nothing it created has been removed."
+msgstr ""
+
+#: build/modules-screen/index.js:4
+#: src/modules-screen/ModulesScreen.js:179
+msgid "Setting saved."
+msgstr ""
+
+#: build/modules-screen/index.js:4
+#: src/modules-screen/ModulesScreen.js:206
+msgid "Turn on only the PageCore features you need. Turning one off never removes what it created."
+msgstr ""
+
+#: build/modules-screen/index.js:4
+#: src/modules-screen/ModulesScreen.js:223
+msgid "Reload this page to update the PageCore menu."
+msgstr ""
+
+#: build/modules-screen/index.js:4
+#: src/modules-screen/ModulesScreen.js:231
+msgid "Reload now"
+msgstr ""
+
+#: build/modules-screen/index.js:4
+#: src/modules-screen/ModulesScreen.js:248
+msgid "No modules are installed yet."
+msgstr ""
+
+#: build/modules-screen/index.js:4
+#: src/modules-screen/ModulesScreen.js:297
+msgid "Advanced"
+msgstr ""
+
+#: build/modules-screen/index.js:4
+#: src/modules-screen/ModulesScreen.js:300
+msgid "Media uploads, and what happens to PageCore’s data when it is deleted."
+msgstr ""
+
+#: build/tablet-navigation-editor/index.js:1
+#: modules/editor-options/tablet-navigation/src/editor/index.js:48
+msgid "Show the menu button at 960px wide and below, instead of only on phones."
+msgstr ""
+
+#: build/tablet-navigation-editor/index.js:1
+#: modules/editor-options/tablet-navigation/src/editor/index.js:54
+msgid "Set Overlay Menu to Mobile to use the menu button on tablets."
+msgstr ""
+
+#: build/tablet-navigation-editor/index.js:1
+#: modules/editor-options/tablet-navigation/src/editor/index.js:62
+msgid "Tablet Menu"
+msgstr ""
+
+#: build/tablet-navigation-editor/index.js:1
+#: modules/editor-options/tablet-navigation/src/editor/index.js:65
+msgid "Use the menu button on tablets"
+msgstr ""

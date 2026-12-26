@@ -1,0 +1,340 @@
+{
+    "name": "First Dance",
+    "colors": {
+        "palette": {
+            "pc-accent": "#9C3F5A",
+            "pc-accent-dark": "#7A2E45",
+            "pc-accent-light": "#F7E3E8",
+            "pc-accent-text": "#FFFFFF",
+            "pc-background": "#FFFCFA",
+            "pc-section": "#FAF3F0",
+            "pc-border": "#EBDDD9",
+            "pc-headings": "#2B1A1E",
+            "pc-text": "#55454A",
+            "pc-link": "#8A364F"
+        }
+    },
+    "spacing": {
+        "pc-20": "0.625rem",
+        "pc-30": "1.25rem",
+        "pc-40": "1.875rem",
+        "pc-50": "clamp(2.75rem, 5.68vw, 4.25rem)",
+        "pc-60": "clamp(4.25rem, 8.52vw, 5.75rem)",
+        "pc-70": "clamp(5.75rem, 11.36vw, 7.75rem)",
+        "pc-80": "clamp(6.5rem, 12.78vw, 9.25rem)"
+    },
+    "borderRadius": {
+        "pc-2": "2px",
+        "pc-4": "4px",
+        "pc-8": "8px",
+        "pc-16": "16px",
+        "pc-20": "20px"
+    },
+    "fontSizes": {
+        "small": {
+            "value": "0.875rem"
+        },
+        "medium": {
+            "value": "1rem"
+        },
+        "large": {
+            "value": "1.1875rem",
+            "fluid": {
+                "min": "1.0688rem",
+                "max": "1.1875rem"
+            }
+        },
+        "x-large": {
+            "value": "1.5rem",
+            "fluid": {
+                "min": "1.23rem",
+                "max": "1.5rem"
+            }
+        },
+        "xx-large": {
+            "value": "2.5rem",
+            "fluid": {
+                "min": "2rem",
+                "max": "2.5rem"
+            }
+        }
+    },
+    "fontFamilies": {
+        "playfair-display": "\"Playfair Display\", serif",
+        "lato": "\"Lato\", sans-serif"
+    },
+    "fonts": [
+        {
+            "slug": "playfair-display",
+            "name": "Playfair Display",
+            "fontFamily": "\"Playfair Display\", serif",
+            "faces": [
+                {
+                    "src": "playfair-display/playfair-display-italic-variable.woff2",
+                    "fontWeight": "400 900",
+                    "fontStyle": "italic",
+                    "format": "woff2"
+                },
+                {
+                    "src": "playfair-display/playfair-display-variable.woff2",
+                    "fontWeight": "400 900",
+                    "fontStyle": "normal",
+                    "format": "woff2"
+                }
+            ]
+        },
+        {
+            "slug": "lato",
+            "name": "Lato",
+            "fontFamily": "\"Lato\", sans-serif",
+            "faces": [
+                {
+                    "src": "lato/lato-100-italic.woff2",
+                    "fontWeight": "100",
+                    "fontStyle": "italic",
+                    "format": "woff2"
+                },
+                {
+                    "src": "lato/lato-100.woff2",
+                    "fontWeight": "100",
+                    "fontStyle": "normal",
+                    "format": "woff2"
+                },
+                {
+                    "src": "lato/lato-300-italic.woff2",
+                    "fontWeight": "300",
+                    "fontStyle": "italic",
+                    "format": "woff2"
+                },
+                {
+                    "src": "lato/lato-300.woff2",
+                    "fontWeight": "300",
+                    "fontStyle": "normal",
+                    "format": "woff2"
+                },
+                {
+                    "src": "lato/lato-400-italic.woff2",
+                    "fontWeight": "400",
+                    "fontStyle": "italic",
+                    "format": "woff2"
+                },
+                {
+                    "src": "lato/lato-400.woff2",
+                    "fontWeight": "400",
+                    "fontStyle": "normal",
+                    "format": "woff2"
+                },
+                {
+                    "src": "lato/lato-700-italic.woff2",
+                    "fontWeight": "700",
+                    "fontStyle": "italic",
+                    "format": "woff2"
+                },
+                {
+                    "src": "lato/lato-700.woff2",
+                    "fontWeight": "700",
+                    "fontStyle": "normal",
+                    "format": "woff2"
+                },
+                {
+                    "src": "lato/lato-900-italic.woff2",
+                    "fontWeight": "900",
+                    "fontStyle": "italic",
+                    "format": "woff2"
+                },
+                {
+                    "src": "lato/lato-900.woff2",
+                    "fontWeight": "900",
+                    "fontStyle": "normal",
+                    "format": "woff2"
+                }
+            ]
+        }
+    ],
+    "layout": {
+        "contentSize": "720px",
+        "wideSize": "1280px"
+    },
+    "styles": {
+        "root": {
+            "typography": {
+                "fontFamily": "var:preset|font-family|lato",
+                "fontWeight": "400",
+                "lineHeight": "1.5",
+                "fontSize": "var:preset|font-size|medium",
+                "letterSpacing": "0rem",
+                "textTransform": "none"
+            },
+            "spacing": {
+                "blockGap": "0",
+                "padding": {
+                    "left": "var:preset|spacing|pc-40",
+                    "right": "var:preset|spacing|pc-40"
+                }
+            }
+        },
+        "elements": {
+            "h1": {
+                "typography": {
+                    "fontSize": "clamp(3.25rem, calc(3.25rem + 1.5vw), 4.375rem)",
+                    "fontWeight": "400",
+                    "textTransform": "uppercase",
+                    "lineHeight": "1.08",
+                    "letterSpacing": "-0.015rem"
+                }
+            },
+            "h2": {
+                "typography": {
+                    "fontSize": "clamp(1.875rem, calc(1.875rem + 0.833vw), 2.5rem)",
+                    "fontWeight": "400",
+                    "textTransform": "uppercase",
+                    "lineHeight": "1.12",
+                    "letterSpacing": "-0.015rem"
+                }
+            },
+            "h3": {
+                "typography": {
+                    "fontSize": "clamp(1.1875rem, calc(1.1875rem + 0.5vw), 1.5625rem)",
+                    "fontWeight": "400",
+                    "textTransform": "uppercase",
+                    "lineHeight": "1.2",
+                    "letterSpacing": "-0.015rem"
+                }
+            },
+            "h4": {
+                "typography": {
+                    "fontSize": "clamp(1rem, calc(1rem + 0.5vw), 1.3125rem)",
+                    "fontWeight": "400",
+                    "textTransform": "uppercase",
+                    "lineHeight": "1.3",
+                    "letterSpacing": "-0.015rem"
+                }
+            },
+            "h5": {
+                "typography": {
+                    "fontSize": "clamp(1rem, calc(1rem + 0.5vw), 1.125rem)",
+                    "fontWeight": "400",
+                    "textTransform": "uppercase",
+                    "lineHeight": "1.4",
+                    "letterSpacing": "-0.015rem"
+                }
+            },
+            "h6": {
+                "typography": {
+                    "fontSize": "clamp(0.875rem, calc(0.875rem + 0.5vw), 0.9375rem)",
+                    "fontWeight": "400",
+                    "textTransform": "uppercase",
+                    "lineHeight": "1.4",
+                    "letterSpacing": "-0.015rem"
+                }
+            },
+            "heading": {
+                "typography": {
+                    "fontWeight": "400",
+                    "fontFamily": "var:preset|font-family|playfair-display",
+                    "textTransform": "uppercase",
+                    "lineHeight": "1.12",
+                    "letterSpacing": "-0.015rem"
+                },
+                "color": {
+                    "text": "var:preset|color|pc-headings"
+                }
+            },
+            "button": {
+                "border": {
+                    "radius": "var:preset|border-radius|pc-4"
+                },
+                ":focus": {
+                    "outline": {
+                        "color": "var:preset|color|pc-accent"
+                    }
+                },
+                "spacing": {
+                    "padding": {
+                        "top": "12px",
+                        "right": "24px",
+                        "bottom": "12px",
+                        "left": "24px"
+                    }
+                },
+                "typography": {
+                    "fontFamily": "var:preset|font-family|lato",
+                    "fontSize": "var:preset|font-size|medium",
+                    "letterSpacing": "0rem",
+                    "textTransform": "none",
+                    "fontWeight": "700",
+                    "lineHeight": "1"
+                }
+            },
+            "caption": {
+                "typography": {
+                    "fontSize": "var:preset|font-size|small",
+                    "lineHeight": "1.4"
+                }
+            },
+            "link": {
+                "color": {
+                    "text": "currentColor"
+                }
+            }
+        },
+        "blocks": {
+            "core/button": {
+                "border": {
+                    "radius": "var:preset|border-radius|pc-4"
+                },
+                "typography": {
+                    "fontFamily": "var:preset|font-family|lato",
+                    "fontSize": "var:preset|font-size|medium",
+                    "fontWeight": "700",
+                    "lineHeight": "1",
+                    "letterSpacing": "0rem",
+                    "textTransform": "none"
+                },
+                "spacing": {
+                    "padding": {
+                        "top": "12px",
+                        "right": "24px",
+                        "bottom": "12px",
+                        "left": "24px"
+                    }
+                },
+                "variations": {
+                    "outline": {
+                        "spacing": {
+                            "padding": {
+                                "top": "12px",
+                                "right": "24px",
+                                "bottom": "12px",
+                                "left": "24px"
+                            }
+                        },
+                        "border": {
+                            "width": "1px",
+                            "style": "solid"
+                        }
+                    }
+                }
+            },
+            "core/code": {
+                "typography": {
+                    "fontFamily": "var:preset|font-family|lato",
+                    "fontSize": "var:preset|font-size|medium",
+                    "fontWeight": "400"
+                },
+                "color": {
+                    "background": "var:preset|color|pc-section",
+                    "text": "var:preset|color|pc-text"
+                },
+                "spacing": {
+                    "padding": {
+                        "top": "var:preset|spacing|pc-40",
+                        "right": "var:preset|spacing|pc-40",
+                        "bottom": "var:preset|spacing|pc-40",
+                        "left": "var:preset|spacing|pc-40"
+                    }
+                }
+            }
+        }
+    }
+}

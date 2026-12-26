@@ -1,0 +1,632 @@
+/* Cards for the style grid. Plain admin CSS - no build step, deliberately. */
+.pagecore-styles .pagecore-style-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+	align-items: start;
+	gap: 20px;
+	margin: 20px 0;
+}
+
+.pagecore-styles .pagecore-style-card {
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	background: #fff;
+	overflow: hidden;
+}
+
+.pagecore-styles .pagecore-style-card.is-active {
+	border-color: #3858e9;
+	box-shadow: 0 0 0 1px #3858e9;
+}
+
+/*
+ * No fixed ratio and no cropping. A thumbnail is a picture of the whole style -
+ * its heading, its type samples, its swatch row - and cover-cropping it to a
+ * 4:3 box cut the swatches off the bottom, which is the part that tells you
+ * what the style is. The card is whatever height the image is.
+ */
+.pagecore-styles .pagecore-style-shot {
+	position: relative;
+	background: #f6f7f7;
+}
+
+.pagecore-styles .pagecore-style-shot img {
+	display: block;
+	width: 100%;
+	height: auto;
+}
+
+/*
+ * The actions sit over the thumbnail and appear on hover, so a wall of cards
+ * reads as pictures rather than as a wall of buttons. Keyboard users get them
+ * on focus, or they would be unreachable without a mouse.
+ */
+.pagecore-styles .pagecore-style-actions {
+	position: absolute;
+	/*
+	 * Above the picture. The picture is positioned now, so without this it
+	 * paints over the controls and a card with a thumbnail has no buttons.
+	 * The stack, bottom to top: drawing, picture, badges, this overlay, and
+	 * the controls that must stay reachable while it is showing.
+	 */
+	z-index: 3;
+	inset: 0;
+	display: flex;
+	flex-direction: row;
+	flex-wrap: wrap;
+	gap: 10px;
+	align-items: center;
+	justify-content: center;
+	padding: 14px;
+	background: rgba(255, 255, 255, 0.92);
+	opacity: 0;
+	transition: opacity 120ms ease;
+}
+
+.pagecore-styles .pagecore-style-card:hover .pagecore-style-actions,
+.pagecore-styles .pagecore-style-actions:focus-within {
+	opacity: 1;
+}
+
+.pagecore-styles .pagecore-style-actions form {
+	margin: 0;
+}
+
+.pagecore-styles .pagecore-style-apply {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	width: 100%;
+}
+
+/* The choice reads before the buttons it governs, and left aligned so it is a
+   sentence rather than a label floating over the middle of a picture. */
+.pagecore-styles .pagecore-style-clear {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	align-self: center;
+	font-size: 12px;
+	line-height: 1.3;
+}
+
+.pagecore-styles .pagecore-style-clear input {
+	margin: 0;
+}
+
+.pagecore-styles .pagecore-style-buttons {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	justify-content: center;
+}
+
+/*
+ * Remove sits in the corner as an x rather than in the row of things you are
+ * likely to want. It shares the card's hover so it is not a permanent mark on
+ * a picture, and it is a real button so it can be reached by keyboard.
+ */
+.pagecore-styles .pagecore-style-remove {
+	position: absolute;
+	top: 8px;
+	right: 8px;
+	z-index: 4;
+	margin: 0;
+	opacity: 0;
+	transition: opacity 120ms ease;
+}
+
+.pagecore-styles .pagecore-style-card:hover .pagecore-style-remove,
+.pagecore-styles .pagecore-style-remove:focus-within {
+	opacity: 1;
+}
+
+.pagecore-styles .pagecore-style-remove button {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 26px;
+	height: 26px;
+	padding: 0;
+	border: 1px solid #dcdcde;
+	border-radius: 50%;
+	background: #fff;
+	color: #50575e;
+	font-size: 17px;
+	line-height: 1;
+	cursor: pointer;
+}
+
+.pagecore-styles .pagecore-style-remove button:hover,
+.pagecore-styles .pagecore-style-remove button:focus-visible {
+	border-color: #d63638;
+	color: #d63638;
+}
+
+/*
+ * The catalogue number, under the thumbnail on hover. It is how a style is
+ * referred to elsewhere - a demo can name "Style 003" - so it has to be
+ * readable from the card, but it is not what you look at a thumbnail for.
+ */
+.pagecore-styles .pagecore-style-number {
+	position: absolute;
+	bottom: 8px;
+	left: 50%;
+	z-index: 4;
+	transform: translateX(-50%);
+	padding: 3px 10px;
+	border-radius: 11px;
+	background: rgba(29, 35, 39, 0.82);
+	color: #fff;
+	font-size: 11px;
+	font-weight: 600;
+	letter-spacing: 0.02em;
+	white-space: nowrap;
+	opacity: 0;
+	transition: opacity 120ms ease;
+}
+
+.pagecore-styles .pagecore-style-card:hover .pagecore-style-number {
+	opacity: 1;
+}
+
+/* The thumbnail is the whole card now, so the active mark sits on it. */
+.pagecore-styles .pagecore-style-badge {
+	position: absolute;
+	top: 8px;
+	left: 8px;
+	z-index: 2;
+	padding: 3px 9px;
+	border-radius: 2px;
+	background: #3858e9;
+	color: #fff;
+	font-size: 11px;
+	font-weight: 600;
+}
+
+/*
+ * Tabs, then breathing room. The description was sitting against the tab
+ * border with nothing between them.
+ */
+.pagecore-styles .nav-tab-wrapper {
+	margin-bottom: 0;
+}
+
+.pagecore-styles .pagecore-styles-intro {
+	margin: 20px 0 4px;
+	max-width: 46rem;
+}
+
+.pagecore-styles .pagecore-style-grid {
+	margin-top: 16px;
+}
+
+/* Fonts, as specimens rather than table rows. */
+.pagecore-styles .pagecore-font-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+	gap: 16px;
+	margin: 16px 0 28px;
+}
+
+.pagecore-styles .pagecore-font-card {
+	display: flex;
+	flex-direction: column;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	background: #fff;
+	overflow: hidden;
+}
+
+/*
+ * The specimen is the point of the card: the name set in its own face, large
+ * enough to judge. A list of names in the admin font tells you nothing about
+ * what you are keeping or deleting.
+ */
+.pagecore-styles .pagecore-font-specimen {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	gap: 6px;
+	min-height: 120px;
+	padding: 18px;
+	border-bottom: 1px solid #f0f0f1;
+	background: #fbfbfc;
+}
+
+.pagecore-styles .pagecore-font-name {
+	font-size: 26px;
+	line-height: 1.2;
+	color: #1d2327;
+}
+
+.pagecore-styles .pagecore-font-alphabet {
+	font-size: 15px;
+	line-height: 1.4;
+	color: #646970;
+}
+
+.pagecore-styles .pagecore-font-actions {
+	position: absolute;
+	inset: 0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background: rgba(255, 255, 255, 0.9);
+	opacity: 0;
+	transition: opacity 120ms ease;
+}
+
+.pagecore-styles .pagecore-font-card:hover .pagecore-font-actions,
+.pagecore-styles .pagecore-font-actions:focus-within {
+	opacity: 1;
+}
+
+.pagecore-styles .pagecore-font-actions form {
+	margin: 0;
+}
+
+.pagecore-styles .pagecore-font-specimen {
+	border-bottom: 0;
+}
+
+.pagecore-styles .pagecore-font-filter {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 6px;
+	margin: 18px 0 0;
+}
+
+.pagecore-styles .pagecore-font-filter .button.is-current {
+	background: #3858e9;
+	border-color: #3858e9;
+	color: #fff;
+}
+
+/*
+ * The tier filter, above the description rather than below it: it governs the
+ * whole grid, so it reads before the sentence explaining what the grid is.
+ * Same shape as the Fonts filter, because it does the same job.
+ */
+.pagecore-styles .pagecore-style-filter {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 6px;
+	margin: 18px 0 0;
+}
+
+.pagecore-styles .pagecore-style-filter .button.is-current {
+	background: #3858e9;
+	border-color: #3858e9;
+	color: #fff;
+}
+
+/* The intro supplies its own top margin; with the filter above it, it does not
+   need to clear the tabs as well. */
+.pagecore-styles .pagecore-style-filter + .pagecore-styles-intro {
+	margin-top: 14px;
+}
+
+/*
+ * The premium marker. Top right, opposite the Active badge so the two can sit
+ * on one card, and beneath the hover overlay so it gets out of the way of the
+ * delete control that shares its corner rather than fighting it for the space.
+ */
+.pagecore-styles .pagecore-style-pro {
+	position: absolute;
+	top: 8px;
+	right: 8px;
+	z-index: 2;
+	padding: 3px 9px;
+	border-radius: 2px;
+	background: #3858e9;
+	color: #fff;
+	font-size: 11px;
+	font-weight: 600;
+	letter-spacing: 0.04em;
+}
+
+/*
+ * The drawn card. It fills the thumbnail slot and the real picture lies on top
+ * of it, so this shows through only when the image has not arrived - which is
+ * also what the card looks like while a slow image is still loading.
+ *
+ * Laid out band for band like the real thumbnails, which are 700x798. The card
+ * is its own size container and --u is one pixel of that 700, so every size
+ * below is written as the thumbnail's own pixel measurement and scales with
+ * the card exactly as the picture does.
+ */
+.pagecore-styles .pagecore-style-draw {
+	--u: calc(100cqw / 700);
+	container-type: inline-size;
+	display: flex;
+	flex-direction: column;
+	aspect-ratio: 700 / 798;
+	overflow: hidden;
+	background: var(--pcd-bg);
+	color: var(--pcd-text);
+	font-family: var(--pcd-sans);
+	line-height: 1.6;
+}
+
+/* Band heights are the thumbnail's own, padding and borders included. */
+.pagecore-styles .pagecore-style-draw,
+.pagecore-styles .pagecore-style-draw * {
+	box-sizing: border-box;
+}
+
+/*
+ * The drawing is what gives the card its height, and the picture is laid over
+ * it. That way a card whose image never arrives - or has not arrived yet - is
+ * exactly as tall as one whose image did, and a grid never reflows as images
+ * land. Both are 700x798, so covering crops nothing.
+ */
+.pagecore-styles .pagecore-style-shot.has-draw img {
+	position: absolute;
+	z-index: 1;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.pagecore-styles .pcd-nav {
+	display: flex;
+	flex: 0 0 calc(103 * var(--u));
+	align-items: center;
+	justify-content: space-between;
+	padding: 0 calc(56 * var(--u));
+	border-bottom: calc(1 * var(--u)) solid var(--pcd-border);
+}
+
+.pagecore-styles .pcd-brand {
+	color: var(--pcd-head);
+	font-family: var(--pcd-serif);
+	font-size: calc(28 * var(--u));
+	font-weight: 600;
+	line-height: 1;
+	white-space: nowrap;
+}
+
+.pagecore-styles .pcd-links {
+	display: flex;
+	gap: calc(24 * var(--u));
+	font-size: calc(15 * var(--u));
+}
+
+.pagecore-styles .pcd-links span:first-child {
+	color: var(--pcd-accent);
+}
+
+.pagecore-styles .pcd-hero {
+	display: flex;
+	flex: 0 0 calc(348 * var(--u));
+	flex-direction: column;
+	align-items: flex-start;
+	padding: calc(40 * var(--u)) calc(56 * var(--u)) 0;
+	background: var(--pcd-section);
+}
+
+.pagecore-styles .pcd-pill {
+	padding: calc(8 * var(--u)) calc(14 * var(--u));
+	border-radius: calc(999 * var(--u));
+	background: color-mix(in srgb, var(--pcd-accent) 14%, #fff);
+	color: color-mix(in srgb, var(--pcd-accent) 72%, #000);
+	font-size: calc(13 * var(--u));
+	font-weight: 600;
+	letter-spacing: 0.1em;
+	line-height: 1.4;
+	text-transform: uppercase;
+}
+
+.pagecore-styles .pcd-title {
+	margin-top: calc(18 * var(--u));
+	color: var(--pcd-head);
+	font-family: var(--pcd-serif);
+	font-size: calc(64 * var(--u));
+	font-weight: 600;
+	line-height: 1.1;
+	white-space: nowrap;
+}
+
+.pagecore-styles .pcd-lede {
+	max-width: calc(490 * var(--u));
+	margin-top: calc(22 * var(--u));
+	font-size: calc(16 * var(--u));
+	line-height: 1.65;
+}
+
+.pagecore-styles .pcd-lede u {
+	color: var(--pcd-head);
+	text-decoration-color: var(--pcd-accent);
+	text-underline-offset: 0.2em;
+}
+
+.pagecore-styles .pcd-buttons {
+	display: flex;
+	gap: calc(16 * var(--u));
+	margin-top: calc(22 * var(--u));
+}
+
+/* The buttons carry the style's own radius, which a row of colours cannot. */
+.pagecore-styles .pcd-btn {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: calc(152 * var(--u));
+	height: calc(54 * var(--u));
+	border: calc(1 * var(--u)) solid var(--pcd-accent);
+	border-radius: calc(var(--pcd-r) * var(--u));
+	background: var(--pcd-accent);
+	color: var(--pcd-on);
+	font-size: calc(16 * var(--u));
+	font-weight: 600;
+	white-space: nowrap;
+}
+
+.pagecore-styles .pcd-btn.is-outline {
+	background: transparent;
+	color: var(--pcd-accent);
+}
+
+.pagecore-styles .pcd-type {
+	display: flex;
+	flex: 0 0 calc(214 * var(--u));
+	gap: calc(24 * var(--u));
+	align-items: center;
+	padding: 0 calc(56 * var(--u));
+}
+
+.pagecore-styles .pcd-display,
+.pagecore-styles .pcd-body {
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	height: calc(150 * var(--u));
+	padding: calc(20 * var(--u)) calc(24 * var(--u));
+	border-radius: calc(var(--pcd-r) * var(--u));
+}
+
+.pagecore-styles .pcd-display {
+	flex: 0 0 calc(250 * var(--u));
+	background: var(--pcd-accent);
+	color: var(--pcd-on);
+}
+
+.pagecore-styles .pcd-aa {
+	font-family: var(--pcd-serif);
+	font-size: calc(64 * var(--u));
+	font-weight: 600;
+	line-height: 1;
+}
+
+.pagecore-styles .pcd-body {
+	flex: 1 1 auto;
+	min-width: 0;
+	border: calc(1 * var(--u)) solid var(--pcd-border);
+	font-size: calc(16 * var(--u));
+	line-height: 1.6;
+}
+
+.pagecore-styles .pcd-label {
+	font-family: var(--pcd-sans);
+	font-size: calc(13 * var(--u));
+	letter-spacing: 0.06em;
+	line-height: 1.4;
+	text-transform: uppercase;
+	opacity: 0.8;
+}
+
+.pagecore-styles .pcd-foot {
+	display: flex;
+	flex: 1 1 auto;
+	align-items: center;
+	justify-content: space-between;
+	padding: 0 calc(56 * var(--u));
+	background: var(--pcd-head);
+	color: var(--pcd-bg);
+}
+
+.pagecore-styles .pcd-fonts {
+	display: flex;
+	gap: calc(24 * var(--u));
+	align-items: baseline;
+	font-size: calc(34 * var(--u));
+	line-height: 1.2;
+	white-space: nowrap;
+}
+
+.pagecore-styles .pcd-font-head {
+	font-family: var(--pcd-serif);
+	font-weight: 600;
+}
+
+.pagecore-styles .pcd-font-body {
+	font-family: var(--pcd-sans);
+	opacity: 0.65;
+}
+
+.pagecore-styles .pcd-swatches {
+	display: flex;
+	gap: calc(16 * var(--u));
+}
+
+.pagecore-styles .pcd-swatches i {
+	width: calc(40 * var(--u));
+	height: calc(40 * var(--u));
+	border: calc(1 * var(--u)) solid color-mix(in srgb, var(--pcd-bg) 70%, transparent);
+	border-radius: calc(var(--pcd-r) * 0.6 * var(--u));
+}
+
+.pagecore-styles .pcd-swatches .s1 { background: color-mix(in srgb, var(--pcd-accent) 72%, #000); }
+.pagecore-styles .pcd-swatches .s2 { background: var(--pcd-accent); }
+.pagecore-styles .pcd-swatches .s3 { background: color-mix(in srgb, var(--pcd-accent) 14%, #fff); }
+
+/*
+ * The upgrade line. A count and a link rather than a row of locked cards -
+ * there is nothing about a premium style on this machine to show.
+ */
+.pagecore-styles .pagecore-style-upgrade {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 14px;
+	margin: 14px 0 0;
+	padding: 12px 16px;
+	border: 1px solid #dcdcde;
+	border-left: 3px solid #3858e9;
+	border-radius: 3px;
+	background: #fff;
+}
+
+.pagecore-styles .pagecore-style-upgrade p {
+	margin: 0;
+	flex: 1 1 16rem;
+}
+
+/*
+ * An action under way: the button that was pressed spins, and stays in sight
+ * if it is one that otherwise only shows on hover. Everything else waits.
+ */
+.pagecore-styles .pagecore-busy-spinner {
+	display: inline-block;
+	box-sizing: border-box;
+	width: 1em;
+	height: 1em;
+	margin-right: 6px;
+	border: 2px solid currentColor;
+	border-right-color: transparent;
+	border-radius: 50%;
+	vertical-align: -0.15em;
+	animation: pagecore-busy-spin 0.75s linear infinite;
+}
+
+.pagecore-styles .pagecore-style-remove .pagecore-busy-spinner {
+	margin-right: 0;
+}
+
+.pagecore-styles button.is-busy {
+	cursor: progress;
+	pointer-events: none;
+}
+
+.pagecore-styles .pagecore-style-actions.is-busy,
+.pagecore-styles .pagecore-style-remove.is-busy,
+.pagecore-styles .pagecore-font-actions.is-busy {
+	opacity: 1;
+}
+
+@keyframes pagecore-busy-spin {
+	to {
+		transform: rotate(360deg);
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.pagecore-styles .pagecore-busy-spinner {
+		animation-duration: 2s;
+	}
+}

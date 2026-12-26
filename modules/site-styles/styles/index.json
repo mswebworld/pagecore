@@ -1,0 +1,715 @@
+{
+    "version": 1,
+    "pro_count": 0,
+    "styles": [
+        {
+            "name": "Solstice",
+            "slug": "style-1",
+            "file": "style-1.json",
+            "thumb": "style-1.webp",
+            "accent": "#427A47",
+            "mode": "light",
+            "fonts": [
+                "Manrope"
+            ],
+            "card": {
+                "bg": "#FCFDFC",
+                "section": "#EFF3EF",
+                "border": "#DBE1DB",
+                "headings": "#1A231A",
+                "text": "#4D5B4E",
+                "accent": "#427A47",
+                "accentText": "#FFFFFF",
+                "radius": "8px",
+                "heading": "\"Manrope\", sans-serif",
+                "body": "\"Manrope\", sans-serif"
+            },
+            "preview": "https://demos.pagecore.net/solar-energy-1",
+            "tags": [
+                "pill",
+                "default"
+            ]
+        },
+        {
+            "name": "Shop Floor",
+            "slug": "style-10",
+            "file": "style-10.json",
+            "thumb": "style-10.webp",
+            "accent": "#BC4309",
+            "mode": "light",
+            "fonts": [
+                "Sora",
+                "DM Sans"
+            ],
+            "card": {
+                "bg": "#FFFFFF",
+                "section": "#F3F4F5",
+                "border": "#D7DADD",
+                "headings": "#16191C",
+                "text": "#454B51",
+                "accent": "#BC4309",
+                "accentText": "#FFFFFF",
+                "radius": "4px",
+                "heading": "\"Sora\", sans-serif",
+                "body": "\"DM Sans\", sans-serif"
+            },
+            "preview": "https://demos.pagecore.net/manufacturing-industrial-1",
+            "tags": []
+        },
+        {
+            "name": "Balance Sheet",
+            "slug": "style-11",
+            "file": "style-11.json",
+            "thumb": "style-11.webp",
+            "accent": "#1F6F4A",
+            "mode": "light",
+            "fonts": [
+                "Public Sans"
+            ],
+            "card": {
+                "bg": "#FFFFFF",
+                "section": "#F3F7F4",
+                "border": "#D3DED6",
+                "headings": "#10231A",
+                "text": "#425349",
+                "accent": "#1F6F4A",
+                "accentText": "#FFFFFF",
+                "radius": "4px",
+                "heading": "\"Public Sans\", sans-serif",
+                "body": "\"Public Sans\", sans-serif"
+            },
+            "preview": "https://demos.pagecore.net/accounting-tax-1",
+            "tags": []
+        },
+        {
+            "name": "Pixel Grid",
+            "slug": "style-12",
+            "file": "style-12.json",
+            "thumb": "style-12.webp",
+            "accent": "#5B3DF5",
+            "mode": "light",
+            "fonts": [
+                "Space Grotesk",
+                "Work Sans"
+            ],
+            "card": {
+                "bg": "#FFFFFF",
+                "section": "#F6F5FB",
+                "border": "#DCD9EA",
+                "headings": "#14112B",
+                "text": "#4A4763",
+                "accent": "#5B3DF5",
+                "accentText": "#FFFFFF",
+                "radius": "4px",
+                "heading": "\"Space Grotesk\", sans-serif",
+                "body": "\"Work Sans\", sans-serif"
+            },
+            "preview": "https://demos.pagecore.net/web-design-development-agency-1",
+            "tags": []
+        },
+        {
+            "name": "Board Formed",
+            "slug": "style-13",
+            "file": "style-13.json",
+            "thumb": "style-13.webp",
+            "accent": "#2F2F2D",
+            "mode": "light",
+            "fonts": [
+                "Instrument Sans"
+            ],
+            "card": {
+                "bg": "#FAFAF8",
+                "section": "#F0F0EC",
+                "border": "#D9D9D3",
+                "headings": "#141414",
+                "text": "#474743",
+                "accent": "#2F2F2D",
+                "accentText": "#FFFFFF",
+                "radius": "4px",
+                "heading": "\"Instrument Sans\", sans-serif",
+                "body": "\"Instrument Sans\", sans-serif"
+            },
+            "preview": "https://demos.pagecore.net/architecture-firm-1",
+            "tags": []
+        },
+        {
+            "name": "Sunrise Array",
+            "slug": "style-14",
+            "file": "style-14.json",
+            "thumb": "style-14.webp",
+            "accent": "#B45309",
+            "mode": "light",
+            "fonts": [
+                "Figtree"
+            ],
+            "card": {
+                "bg": "#FFFDF8",
+                "section": "#FBF4E6",
+                "border": "#E9DDC6",
+                "headings": "#24190A",
+                "text": "#52452F",
+                "accent": "#B45309",
+                "accentText": "#FFFFFF",
+                "radius": "4px",
+                "heading": "\"Figtree\", sans-serif",
+                "body": "\"Figtree\", sans-serif"
+            },
+            "preview": "https://demos.pagecore.net/solar-renewable-energy-1",
+            "tags": []
+        },
+        {
+            "name": "Service Desk",
+            "slug": "style-15",
+            "file": "style-15.json",
+            "thumb": "style-15.webp",
+            "accent": "#0B63CE",
+            "mode": "light",
+            "fonts": [
+                "Inter"
+            ],
+            "card": {
+                "bg": "#FFFFFF",
+                "section": "#F3F6FA",
+                "border": "#D4DCE6",
+                "headings": "#0D1B2A",
+                "text": "#414F62",
+                "accent": "#0B63CE",
+                "accentText": "#FFFFFF",
+                "radius": "4px",
+                "heading": "\"Inter\", sans-serif",
+                "body": "\"Inter\", sans-serif"
+            },
+            "preview": "https://demos.pagecore.net/it-services-technology-1",
+            "tags": []
+        },
+        {
+            "name": "Clear Clinic",
+            "slug": "style-16",
+            "file": "style-16.json",
+            "thumb": "style-16.webp",
+            "accent": "#0A7C8C",
+            "mode": "light",
+            "fonts": [
+                "DM Sans",
+                "Inter"
+            ],
+            "card": {
+                "bg": "#FFFFFF",
+                "section": "#F2F8F9",
+                "border": "#D0DFE2",
+                "headings": "#0C2227",
+                "text": "#41575D",
+                "accent": "#0A7C8C",
+                "accentText": "#FFFFFF",
+                "radius": "4px",
+                "heading": "\"DM Sans\", sans-serif",
+                "body": "\"Inter\", sans-serif"
+            },
+            "preview": "https://demos.pagecore.net/medical-clinic-healthcare-1",
+            "tags": []
+        },
+        {
+            "name": "Shortlist",
+            "slug": "style-17",
+            "file": "style-17.json",
+            "thumb": "style-17.webp",
+            "accent": "#7A2E6E",
+            "mode": "light",
+            "fonts": [
+                "Plus Jakarta Sans"
+            ],
+            "card": {
+                "bg": "#FFFFFF",
+                "section": "#F8F4F7",
+                "border": "#E2D8E0",
+                "headings": "#23121F",
+                "text": "#52474F",
+                "accent": "#7A2E6E",
+                "accentText": "#FFFFFF",
+                "radius": "4px",
+                "heading": "\"Plus Jakarta Sans\", sans-serif",
+                "body": "\"Plus Jakarta Sans\", sans-serif"
+            },
+            "preview": "https://demos.pagecore.net/recruitment-staffing-1",
+            "tags": []
+        },
+        {
+            "name": "Call Out",
+            "slug": "style-18",
+            "file": "style-18.json",
+            "thumb": "style-18.webp",
+            "accent": "#C2261F",
+            "mode": "light",
+            "fonts": [
+                "Rubik",
+                "Nunito"
+            ],
+            "card": {
+                "bg": "#FFFFFF",
+                "section": "#F7F5F3",
+                "border": "#E2DCD7",
+                "headings": "#1F1513",
+                "text": "#514845",
+                "accent": "#C2261F",
+                "accentText": "#FFFFFF",
+                "radius": "4px",
+                "heading": "\"Rubik\", sans-serif",
+                "body": "\"Nunito\", sans-serif"
+            },
+            "preview": "https://demos.pagecore.net/home-services-1",
+            "tags": []
+        },
+        {
+            "name": "Darkroom",
+            "slug": "style-19",
+            "file": "style-19.json",
+            "thumb": "style-19.webp",
+            "accent": "#E0C080",
+            "mode": "dark",
+            "fonts": [
+                "Playfair Display",
+                "Inter"
+            ],
+            "card": {
+                "bg": "#0F0F10",
+                "section": "#18181A",
+                "border": "#323236",
+                "headings": "#F5F5F3",
+                "text": "#C4C4C0",
+                "accent": "#E0C080",
+                "accentText": "#14110A",
+                "radius": "4px",
+                "heading": "\"Playfair Display\", serif",
+                "body": "\"Inter\", sans-serif"
+            },
+            "preview": "https://demos.pagecore.net/photography-studio-1",
+            "tags": []
+        },
+        {
+            "name": "Nuvra",
+            "slug": "style-2",
+            "file": "style-2.json",
+            "thumb": "style-2.webp",
+            "accent": "#50575E",
+            "mode": "light",
+            "fonts": [
+                "DM Sans",
+                "Inter"
+            ],
+            "card": {
+                "bg": "#F8F9F9",
+                "section": "#F0F1F2",
+                "border": "#DCDEE0",
+                "headings": "#191C1F",
+                "text": "#4E5256",
+                "accent": "#50575E",
+                "accentText": "#FFFFFF",
+                "radius": "4px",
+                "heading": "\"DM Sans\", sans-serif",
+                "body": "\"Inter\", sans-serif"
+            },
+            "preview": "https://demos.pagecore.net/agency-1",
+            "tags": [
+                "rounded",
+                "default"
+            ]
+        },
+        {
+            "name": "Lake House",
+            "slug": "style-20",
+            "file": "style-20.json",
+            "thumb": "style-20.webp",
+            "accent": "#2F5D50",
+            "mode": "light",
+            "fonts": [
+                "Fraunces",
+                "Inter"
+            ],
+            "card": {
+                "bg": "#FCFBF7",
+                "section": "#F3F1EA",
+                "border": "#DDD9CD",
+                "headings": "#18231F",
+                "text": "#465049",
+                "accent": "#2F5D50",
+                "accentText": "#FFFFFF",
+                "radius": "4px",
+                "heading": "\"Fraunces\", serif",
+                "body": "\"Inter\", sans-serif"
+            },
+            "preview": "https://demos.pagecore.net/hotel-resort-1",
+            "tags": []
+        },
+        {
+            "name": "Wood Fire",
+            "slug": "style-21",
+            "file": "style-21.json",
+            "thumb": "style-21.webp",
+            "accent": "#A6341B",
+            "mode": "light",
+            "fonts": [
+                "DM Serif Display",
+                "DM Sans"
+            ],
+            "card": {
+                "bg": "#FFFCF7",
+                "section": "#F8F1E7",
+                "border": "#E8DCCB",
+                "headings": "#2A1810",
+                "text": "#55453B",
+                "accent": "#A6341B",
+                "accentText": "#FFFFFF",
+                "radius": "4px",
+                "heading": "\"DM Serif Display\", serif",
+                "body": "\"DM Sans\", sans-serif"
+            },
+            "preview": "https://demos.pagecore.net/restaurant-cafe-1",
+            "tags": []
+        },
+        {
+            "name": "Site Board",
+            "slug": "style-22",
+            "file": "style-22.json",
+            "thumb": "style-22.webp",
+            "accent": "#F2B705",
+            "mode": "dark",
+            "fonts": [
+                "Oswald",
+                "DM Sans"
+            ],
+            "card": {
+                "bg": "#16181B",
+                "section": "#1F2226",
+                "border": "#3A3F45",
+                "headings": "#F6F6F4",
+                "text": "#C5C8CC",
+                "accent": "#F2B705",
+                "accentText": "#16130A",
+                "radius": "4px",
+                "heading": "\"Oswald\", sans-serif",
+                "body": "\"DM Sans\", sans-serif"
+            },
+            "preview": "https://demos.pagecore.net/construction-building-1",
+            "tags": []
+        },
+        {
+            "name": "Lecture Hall",
+            "slug": "style-23",
+            "file": "style-23.json",
+            "thumb": "style-23.webp",
+            "accent": "#2D4FA3",
+            "mode": "light",
+            "fonts": [
+                "Merriweather",
+                "Nunito Sans"
+            ],
+            "card": {
+                "bg": "#FFFFFF",
+                "section": "#F4F6FB",
+                "border": "#D7DDEA",
+                "headings": "#121A30",
+                "text": "#444E66",
+                "accent": "#2D4FA3",
+                "accentText": "#FFFFFF",
+                "radius": "4px",
+                "heading": "\"Merriweather\", serif",
+                "body": "\"Nunito Sans\", sans-serif"
+            },
+            "preview": "https://demos.pagecore.net/education-training-institute-1",
+            "tags": []
+        },
+        {
+            "name": "First Dance",
+            "slug": "style-24",
+            "file": "style-24.json",
+            "thumb": "style-24.webp",
+            "accent": "#9C3F5A",
+            "mode": "light",
+            "fonts": [
+                "Playfair Display",
+                "Lato"
+            ],
+            "card": {
+                "bg": "#FFFCFA",
+                "section": "#FAF3F0",
+                "border": "#EBDDD9",
+                "headings": "#2B1A1E",
+                "text": "#55454A",
+                "accent": "#9C3F5A",
+                "accentText": "#FFFFFF",
+                "radius": "4px",
+                "heading": "\"Playfair Display\", serif",
+                "body": "\"Lato\", sans-serif"
+            },
+            "preview": "https://demos.pagecore.net/event-wedding-planning-1",
+            "tags": []
+        },
+        {
+            "name": "Pit Lane",
+            "slug": "style-25",
+            "file": "style-25.json",
+            "thumb": "style-25.webp",
+            "accent": "#0F4C9A",
+            "mode": "light",
+            "fonts": [
+                "Archivo",
+                "Inter"
+            ],
+            "card": {
+                "bg": "#FFFFFF",
+                "section": "#F2F4F6",
+                "border": "#D5DAE0",
+                "headings": "#111820",
+                "text": "#434C57",
+                "accent": "#0F4C9A",
+                "accentText": "#FFFFFF",
+                "radius": "4px",
+                "heading": "\"Archivo\", sans-serif",
+                "body": "\"Inter\", sans-serif"
+            },
+            "preview": "https://demos.pagecore.net/auto-repair-car-service-1",
+            "tags": []
+        },
+        {
+            "name": "Uptime",
+            "slug": "style-26",
+            "file": "style-26.json",
+            "thumb": "style-26.webp",
+            "accent": "#4ADE80",
+            "mode": "dark",
+            "fonts": [
+                "Geist"
+            ],
+            "card": {
+                "bg": "#0A0F1C",
+                "section": "#111829",
+                "border": "#26314A",
+                "headings": "#F2F5FA",
+                "text": "#B6C0D2",
+                "accent": "#4ADE80",
+                "accentText": "#06140B",
+                "radius": "4px",
+                "heading": "\"Geist\", sans-serif",
+                "body": "\"Geist\", sans-serif"
+            },
+            "preview": "https://demos.pagecore.net/web-hosting-cloud-1",
+            "tags": []
+        },
+        {
+            "name": "Clay Room",
+            "slug": "style-27",
+            "file": "style-27.json",
+            "thumb": "style-27.webp",
+            "accent": "#8A4B2E",
+            "mode": "light",
+            "fonts": [
+                "Cormorant Garamond",
+                "Lato"
+            ],
+            "card": {
+                "bg": "#FBF8F4",
+                "section": "#F3EDE5",
+                "border": "#E0D6C9",
+                "headings": "#2A201A",
+                "text": "#544840",
+                "accent": "#8A4B2E",
+                "accentText": "#FFFFFF",
+                "radius": "4px",
+                "heading": "\"Cormorant Garamond\", serif",
+                "body": "\"Lato\", sans-serif"
+            },
+            "preview": "https://demos.pagecore.net/interior-design-2",
+            "tags": []
+        },
+        {
+            "name": "Twinmor",
+            "slug": "style-3",
+            "file": "style-3.json",
+            "thumb": "style-3.webp",
+            "accent": "#7E6144",
+            "mode": "light",
+            "fonts": [
+                "Domine",
+                "Nunito Sans"
+            ],
+            "card": {
+                "bg": "#F9F9F8",
+                "section": "#F0EDEB",
+                "border": "#E1DEDB",
+                "headings": "#231F1A",
+                "text": "#5B544D",
+                "accent": "#7E6144",
+                "accentText": "#FFFFFF",
+                "radius": "4px",
+                "heading": "\"Domine\", serif",
+                "body": "\"Nunito Sans\", sans-serif"
+            },
+            "preview": "https://demos.pagecore.net/interior-design-1",
+            "tags": [
+                "regular",
+                "default"
+            ]
+        },
+        {
+            "name": "Elevate",
+            "slug": "style-4",
+            "file": "style-4.json",
+            "thumb": "style-4.webp",
+            "accent": "#444C7E",
+            "mode": "light",
+            "fonts": [
+                "Epilogue",
+                "Inter"
+            ],
+            "card": {
+                "bg": "#F8F8F9",
+                "section": "#EBEBF0",
+                "border": "#DBDCE1",
+                "headings": "#1A1B23",
+                "text": "#4D4F5B",
+                "accent": "#444C7E",
+                "accentText": "#FFFFFF",
+                "radius": "4px",
+                "heading": "\"Epilogue\", sans-serif",
+                "body": "\"Inter\", sans-serif"
+            },
+            "preview": "https://demos.pagecore.net/agency-2",
+            "tags": [
+                "sharp",
+                "default"
+            ]
+        },
+        {
+            "name": "Venturo",
+            "slug": "style-5",
+            "file": "style-5.json",
+            "thumb": "style-5.webp",
+            "accent": "#444C7E",
+            "mode": "light",
+            "fonts": [
+                "Archivo"
+            ],
+            "card": {
+                "bg": "#F8F8F9",
+                "section": "#EBEBF0",
+                "border": "#DBDCE1",
+                "headings": "#1A1B23",
+                "text": "#4D4F5B",
+                "accent": "#444C7E",
+                "accentText": "#FFFFFF",
+                "radius": "4px",
+                "heading": "\"Archivo\", sans-serif",
+                "body": "\"Archivo\", sans-serif"
+            },
+            "preview": "https://demos.pagecore.net/corporate-1",
+            "tags": [
+                "sharp",
+                "relaxed"
+            ]
+        },
+        {
+            "name": "Boardroom Navy",
+            "slug": "style-6",
+            "file": "style-6.json",
+            "thumb": "style-6.webp",
+            "accent": "#1F4E8C",
+            "mode": "light",
+            "fonts": [
+                "Plus Jakarta Sans",
+                "Inter"
+            ],
+            "card": {
+                "bg": "#FFFFFF",
+                "section": "#F4F6FA",
+                "border": "#D5DCE6",
+                "headings": "#0E1B2E",
+                "text": "#445063",
+                "accent": "#1F4E8C",
+                "accentText": "#FFFFFF",
+                "radius": "4px",
+                "heading": "\"Plus Jakarta Sans\", sans-serif",
+                "body": "\"Inter\", sans-serif"
+            },
+            "preview": "https://demos.pagecore.net/business-consulting-1",
+            "tags": []
+        },
+        {
+            "name": "Clear Path",
+            "slug": "style-7",
+            "file": "style-7.json",
+            "thumb": "style-7.webp",
+            "accent": "#3F6B57",
+            "mode": "light",
+            "fonts": [
+                "Lora",
+                "Inter"
+            ],
+            "card": {
+                "bg": "#FFFFFF",
+                "section": "#F4F7F3",
+                "border": "#D6DFD8",
+                "headings": "#17241D",
+                "text": "#44534B",
+                "accent": "#3F6B57",
+                "accentText": "#FFFFFF",
+                "radius": "4px",
+                "heading": "\"Lora\", serif",
+                "body": "\"Inter\", sans-serif"
+            },
+            "preview": "https://demos.pagecore.net/life-business-coaching-1",
+            "tags": []
+        },
+        {
+            "name": "Counsel Navy",
+            "slug": "style-8",
+            "file": "style-8.json",
+            "thumb": "style-8.webp",
+            "accent": "#1B365D",
+            "mode": "light",
+            "fonts": [
+                "Libre Baskerville",
+                "Open Sans"
+            ],
+            "card": {
+                "bg": "#FFFFFF",
+                "section": "#F4F6F9",
+                "border": "#D5DBE4",
+                "headings": "#0F1A2B",
+                "text": "#434E5E",
+                "accent": "#1B365D",
+                "accentText": "#FFFFFF",
+                "radius": "4px",
+                "heading": "\"Libre Baskerville\", serif",
+                "body": "\"Open Sans\", sans-serif"
+            },
+            "preview": "https://demos.pagecore.net/law-firm-1",
+            "tags": []
+        },
+        {
+            "name": "Hot Desk",
+            "slug": "style-9",
+            "file": "style-9.json",
+            "thumb": "style-9.webp",
+            "accent": "#C2452D",
+            "mode": "light",
+            "fonts": [
+                "Outfit",
+                "Inter"
+            ],
+            "card": {
+                "bg": "#FFFFFF",
+                "section": "#FAF6F3",
+                "border": "#E7DDD6",
+                "headings": "#231815",
+                "text": "#524641",
+                "accent": "#C2452D",
+                "accentText": "#FFFFFF",
+                "radius": "4px",
+                "heading": "\"Outfit\", sans-serif",
+                "body": "\"Inter\", sans-serif"
+            },
+            "preview": "https://demos.pagecore.net/coworking-shared-office-1",
+            "tags": []
+        }
+    ]
+}

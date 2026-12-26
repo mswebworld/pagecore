@@ -1,0 +1,360 @@
+{
+	"comment": "The demo sites PageCore offers, and the only addresses this plugin will connect to. Every host named in this file is trusted; nothing a demo or a pattern file says at runtime can add one. Only the exact host counts: a subdomain is trusted only when it is named here too. demos is the list of starter sites, in the order the Starter Sites screen shows them: each needs name, slug and url; description, categories, thumbnail (a full address, or a path under thumbnailBase), preview (the address the Preview button opens, default url) and tier (free or pro, default free) are optional. To add a starter site, add an entry here, upload its card image to cardThumbnailBase as <slug>.<thumbnailExtension> and its page screenshots to thumbnailBase/<slug>/<page>.<thumbnailExtension>. cardThumbnailBase is where each starter site's card image lives, named for its slug. thumbnailBase and thumbnailLargeBase are where kit page screenshots live, in one folder per demo named for the demo's slug, holding one image per page named for the page's slug; they may be the same address. thumbnailExtension is the format all of them are saved in. imageHosts is where pattern images may be copied from. patternsBase is where the pattern files live: the index.json and one file per category. Every address here must be https. pageOrder fixes the order pages appear in when a kit is opened; a page it does not name follows the ones it does.",
+	"patternsBase": "https://pagecore.net/pagecore-content/patterns/",
+	"imageHosts": [
+		"https://pagecore.net",
+		"https://demos.pagecore.net"
+	],
+	"cardThumbnailBase": "https://pagecore.net/pagecore-content/starter-sites/",
+	"thumbnailBase": "https://pagecore.net/pagecore-content/templates/",
+	"thumbnailLargeBase": "https://pagecore.net/pagecore-content/templates/",
+	"thumbnailExtension": "webp",
+	"pageOrder": [
+		"home",
+		"about",
+		"services",
+		"what-we-do",
+		"programmes",
+		"projects",
+		"work",
+		"portfolio",
+		"case-studies",
+		"contact"
+	],
+	"demos": [
+		{
+			"name": "Default",
+			"slug": "default",
+			"url": "https://demos.pagecore.net/default"
+		},
+		{
+			"name": "Agency 1",
+			"slug": "agency-1",
+			"url": "https://demos.pagecore.net/agency-1"
+		},
+		{
+			"name": "Interior Design",
+			"slug": "interior-design-1",
+			"url": "https://demos.pagecore.net/interior-design-1"
+		},
+		{
+			"name": "Agency 2",
+			"slug": "agency-2",
+			"url": "https://demos.pagecore.net/agency-2"
+		},
+		{
+			"name": "Corporate 1",
+			"slug": "corporate-1",
+			"url": "https://demos.pagecore.net/corporate-1"
+		},
+		{
+			"name": "Solar Energy 1",
+			"slug": "solar-energy-1",
+			"url": "https://demos.pagecore.net/solar-energy-1"
+		},
+		{
+			"name": "Business Consulting 1",
+			"slug": "business-consulting-1",
+			"url": "https://demos.pagecore.net/business-consulting-1",
+			"pageOrder": [
+				"home",
+				"about",
+				"services",
+				"client-work",
+				"contact"
+			]
+		},
+		{
+			"name": "Life & Business Coaching 1",
+			"slug": "life-business-coaching-1",
+			"url": "https://demos.pagecore.net/life-business-coaching-1",
+			"pageOrder": [
+				"home",
+				"about",
+				"coaching",
+				"pricing",
+				"contact"
+			]
+		},
+		{
+			"name": "Law Firm 1",
+			"slug": "law-firm-1",
+			"url": "https://demos.pagecore.net/law-firm-1",
+			"pageOrder": [
+				"home",
+				"about",
+				"services",
+				"results",
+				"contact"
+			]
+		},
+		{
+			"name": "Coworking & Shared Office 1",
+			"slug": "coworking-shared-office-1",
+			"url": "https://demos.pagecore.net/coworking-shared-office-1",
+			"pageOrder": [
+				"home",
+				"about",
+				"membership",
+				"the-space",
+				"contact"
+			]
+		},
+		{
+			"name": "Manufacturing & Industrial 1",
+			"slug": "manufacturing-industrial-1",
+			"url": "https://demos.pagecore.net/manufacturing-industrial-1",
+			"pageOrder": [
+				"home",
+				"about",
+				"capabilities",
+				"projects",
+				"contact"
+			]
+		},
+		{
+			"name": "Accounting & Tax 1",
+			"slug": "accounting-tax-1",
+			"url": "https://demos.pagecore.net/accounting-tax-1",
+			"pageOrder": [
+				"home",
+				"about",
+				"services",
+				"case-studies",
+				"contact",
+				"books-made-current",
+				"payroll-made-simple",
+				"calmer-tax-season",
+				"ready-for-a-lender"
+			]
+		},
+		{
+			"name": "Web Design & Development Agency 1",
+			"slug": "web-design-development-agency-1",
+			"url": "https://demos.pagecore.net/web-design-development-agency-1",
+			"pageOrder": [
+				"home",
+				"studio",
+				"work",
+				"services",
+				"contact"
+			]
+		},
+		{
+			"name": "Architecture Firm 1",
+			"slug": "architecture-firm-1",
+			"url": "https://demos.pagecore.net/architecture-firm-1",
+			"pageOrder": [
+				"home",
+				"studio",
+				"projects",
+				"services",
+				"contact",
+				"start-a-project",
+				"lake-house",
+				"merchants-building",
+				"garden-house",
+				"glass-office-tower"
+			]
+		},
+		{
+			"name": "Solar & Renewable Energy 1",
+			"slug": "solar-renewable-energy-1",
+			"url": "https://demos.pagecore.net/solar-renewable-energy-1",
+			"pageOrder": [
+				"home",
+				"about",
+				"services",
+				"projects",
+				"faq",
+				"contact"
+			]
+		},
+		{
+			"name": "IT Services & Technology 1",
+			"slug": "it-services-technology-1",
+			"url": "https://demos.pagecore.net/it-services-technology-1",
+			"pageOrder": [
+				"home",
+				"about",
+				"services",
+				"case-studies",
+				"contact"
+			]
+		},
+		{
+			"name": "Medical Clinic & Healthcare 1",
+			"slug": "medical-clinic-healthcare-1",
+			"url": "https://demos.pagecore.net/medical-clinic-healthcare-1",
+			"pageOrder": [
+				"home",
+				"about",
+				"services",
+				"our-clinic",
+				"contact"
+			]
+		},
+		{
+			"name": "Recruitment & Staffing 1",
+			"slug": "recruitment-staffing-1",
+			"url": "https://demos.pagecore.net/recruitment-staffing-1",
+			"pageOrder": [
+				"home",
+				"about",
+				"services",
+				"results",
+				"contact"
+			]
+		},
+		{
+			"name": "Home Services 1",
+			"slug": "home-services-1",
+			"url": "https://demos.pagecore.net/home-services-1",
+			"pageOrder": [
+				"home",
+				"about",
+				"services",
+				"our-work",
+				"contact"
+			]
+		},
+		{
+			"name": "Photography Studio 1",
+			"slug": "photography-studio-1",
+			"url": "https://demos.pagecore.net/photography-studio-1",
+			"pageOrder": [
+				"home",
+				"about",
+				"portfolio",
+				"services",
+				"prices",
+				"book-a-session",
+				"contact",
+				"hill-towns",
+				"rhinos-at-dawn",
+				"forest-lodge",
+				"classic-coupe"
+			]
+		},
+		{
+			"name": "Hotel & Resort 1",
+			"slug": "hotel-resort-1",
+			"url": "https://demos.pagecore.net/hotel-resort-1",
+			"pageOrder": [
+				"home",
+				"about",
+				"the-resort",
+				"gallery",
+				"location",
+				"contact",
+				"family-suite",
+				"twin-lake-room",
+				"evening-suite",
+				"forest-lounge",
+				"poolside-lunch",
+				"infinity-pool",
+				"mountain-table",
+				"boat-mornings"
+			]
+		},
+		{
+			"name": "Restaurant & Café 1",
+			"slug": "restaurant-cafe-1",
+			"url": "https://demos.pagecore.net/restaurant-cafe-1",
+			"pageOrder": [
+				"home",
+				"about",
+				"dining",
+				"menu",
+				"contact"
+			]
+		},
+		{
+			"name": "Construction & Building 1",
+			"slug": "construction-building-1",
+			"url": "https://demos.pagecore.net/construction-building-1",
+			"pageOrder": [
+				"home",
+				"about",
+				"services",
+				"projects",
+				"contact",
+				"timber-frame-family-home",
+				"modern-hillside-villa",
+				"re-roof-period-house",
+				"kitchen-and-rear-extension",
+				"concrete-frame-offices",
+				"estate-drainage",
+				"cafe-and-bar-fit-out",
+				"courtyard-landscaping"
+			]
+		},
+		{
+			"name": "Education & Training Institute 1",
+			"slug": "education-training-institute-1",
+			"url": "https://demos.pagecore.net/education-training-institute-1",
+			"pageOrder": [
+				"home",
+				"about",
+				"courses",
+				"student-life",
+				"contact"
+			]
+		},
+		{
+			"name": "Event & Wedding Planning 1",
+			"slug": "event-wedding-planning-1",
+			"url": "https://demos.pagecore.net/event-wedding-planning-1",
+			"pageOrder": [
+				"home",
+				"about",
+				"services",
+				"weddings",
+				"packages",
+				"contact",
+				"cathedral-wedding",
+				"chapel-in-the-woods",
+				"gallery-reception",
+				"bridal-morning"
+			]
+		},
+		{
+			"name": "Auto Repair & Car Service 1",
+			"slug": "auto-repair-car-service-1",
+			"url": "https://demos.pagecore.net/auto-repair-car-service-1",
+			"pageOrder": [
+				"home",
+				"about",
+				"services",
+				"our-work",
+				"contact",
+				"book-a-service"
+			]
+		},
+		{
+			"name": "Web Hosting & Cloud 1",
+			"slug": "web-hosting-cloud-1",
+			"url": "https://demos.pagecore.net/web-hosting-cloud-1",
+			"pageOrder": [
+				"home",
+				"about",
+				"hosting",
+				"use-cases",
+				"pricing",
+				"contact"
+			]
+		},
+		{
+			"name": "Interior Design 2",
+			"slug": "interior-design-2",
+			"url": "https://demos.pagecore.net/interior-design-2",
+			"pageOrder": [
+				"home",
+				"studio",
+				"portfolio",
+				"services",
+				"contact"
+			]
+		}
+	]
+}

@@ -1,0 +1,18 @@
+/**
+ * Absolute Position.
+ *
+ * A block set to Sticky or Fixed with the native Position control is left to
+ * WordPress, which marks it .is-position-sticky or .is-position-fixed. The
+ * two :not() also lift this rule over the editor's own position: relative on
+ * every block, so the canvas matches the page.
+ *
+ * An absolute block shrinks to its content, so it is given the full width of
+ * what it is positioned against, and a z-index that keeps it over the content
+ * it now overlaps, such as a header laid over a hero.
+ */
+
+.is-pc-position-absolute:not(.is-position-sticky):not(.is-position-fixed) {
+	position: absolute;
+	width: 100%;
+	z-index: 999;
+}

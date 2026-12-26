@@ -1,0 +1,17 @@
+{
+  "name": "pagecore",
+  "version": "1.0.3",
+  "private": true,
+  "description": "Admin applications for the PageCore plugin.",
+  "author": "Mahesh Patel",
+  "license": "GPL-2.0-or-later",
+  "scripts": {
+    "build": "wp-scripts build",
+    "start": "wp-scripts start",
+    "lint:js": "wp-scripts lint-js src modules",
+    "format": "wp-scripts format src modules"
+  },
+  "devDependencies": {
+    "@wordpress/scripts": "^35.0.0"
+  }
+}
