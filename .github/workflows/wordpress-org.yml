@@ -1,0 +1,47 @@
+name: Send to WordPress.org
+
+# Publishing a release sends it to WordPress.org.
+# "Run workflow" on the Actions page is a test: it sends nothing.
+on:
+  release:
+    types: [released]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: wordpress-org
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Check the version numbers
+        env:
+          TAG: ${{ github.event.release.tag_name }}
+        run: .github/scripts/check.sh "$TAG"
+
+      - name: Test run (sends nothing)
+        if: github.event_name == 'workflow_dispatch'
+        uses: 10up/action-wordpress-plugin-deploy@54bd289b8525fd23a5c365ec369185f2966529c2 # 2.3.0
+        with:
+          dry-run: true
+        env:
+          SVN_USERNAME: not-used-in-a-test
+          SVN_PASSWORD: not-used-in-a-test
+          SLUG: pagecore
+          VERSION: test-run
+
+      - name: Send to WordPress.org
+        if: github.event_name == 'release'
+        uses: 10up/action-wordpress-plugin-deploy@54bd289b8525fd23a5c365ec369185f2966529c2 # 2.3.0
+        env:
+          SVN_USERNAME: ${{ secrets.SVN_USERNAME }}
+          SVN_PASSWORD: ${{ secrets.SVN_PASSWORD }}
+          SLUG: pagecore
